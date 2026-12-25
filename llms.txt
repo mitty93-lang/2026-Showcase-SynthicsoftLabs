@@ -16,7 +16,7 @@
 
 - Demonstrated next-generation AI engineering: https://synthicsoft-labs-2026-showcase.deed.page/#next-generation-ai
 
-- Independent mirror: https://lark-calm-granite.pagey.site/
+- Independent mirror: https://oasis-cherry-fjord.pagey.site/
 
 - [Historical public release catalogue](catalogue.html): 1,512 archive cards over six workstreams, safe named records and complete category aggregates.
 - [Historical catalogue metadata](catalogue.json): full coverage counts, safe names, versions and provenance.

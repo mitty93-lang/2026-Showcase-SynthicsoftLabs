@@ -52,7 +52,7 @@
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "28aff30d98092979df7d6d6fe58c558e4477c928c58d1f557f9b4b02fe65d12f",
+  "portfolio_sha256": "795888a0149ca7e975ab41ea45d154f223a7af78607829e3accbf1e98e0fc783",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,
@@ -109,7 +109,7 @@
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
   "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
-  "independent_mirror": "https://lark-calm-granite.pagey.site/",
+  "independent_mirror": "https://oasis-cherry-fjord.pagey.site/",
   "historical_release_catalogue": {
     "archive_cards": 1512,
     "workstreams": 6,
