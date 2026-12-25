@@ -399,9 +399,14 @@
       },
       "sameAs": [
         "https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs",
-        "https://lark-calm-granite.pagey.site/"
+        "https://tulip-rush-rock.pagey.site/"
       ],
       "hasPart": [
+        {
+          "@type": "CreativeWork",
+          "name": "2026 capabilities and achievements",
+          "url": "https://synthicsoft-labs-2026-showcase.deed.page/showcase.md"
+        },
         {
           "@type": "CollectionPage",
           "name": "Historical release catalogue",

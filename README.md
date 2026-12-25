@@ -7,6 +7,25 @@
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**  
 2026 portfolio edition · December 25, 2026. Research, engineering and historical release record.
 
+## 2026 Showcase — Engineering capabilities for next-generation AI
+
+Synthicsoft Labs brings an extensive body of work together around the central engineering challenges of advanced AI: reasoning, persistent context, memory, coordinated work, evaluation, interoperability, continuous improvement, and reliable delivery. The 2026 showcase presents the frameworks, software, research outcomes and demonstrations that make up that program.
+
+- **Continuity, context and memory** — KAIROS · RIVERS · Cathedral: Sustained context, accumulated research history, coherent work across interactions and a long-lived architecture for continuity. The Cathedral research explores preservation of continuity between exchanges.
+- **Reasoning and mathematical intelligence** — ATHOS · Rivers Metric · RSHL · SynthicSpark: Original research on formal reasoning, geometric structure, symbolic relationships and mathematical consistency. Released arithmetic and combinatorial software demonstrates exact, independently checkable results.
+- **Autonomous research and software engineering** — SUARL · TheRiversEra · StackWeft: A 50-stage research and engineering lifecycle, with recurring product development, qualification, documentation, publication and archival work. The December 25 register alone records 96 delivered or qualified entries.
+- **Coordination and sustained engineering** — Long Table · ALETHEIA · MACHINA: Research into organizing work across multiple objectives, preserving interaction context and documenting coordination across research and engineering families.
+- **Continuous evaluation and correction** — PhallusCounter · Conversation Practice: A structured response-quality taxonomy grew to 197 categories. The offline outcome scoreboard and synthetic conversation practice tools produce inspectable performance records.
+- **Structured data and research workflows** — StackWeft · ContextParcel · PaperIndex · LessonWeave: Local software products for arranging information, bibliographic organization, classroom exercises, document construction and reproducible exports.
+- **Research publication and provenance** — SynthicForce · Rivers Archive · GrantReceipt: Authorship, bibliographic records, versioned documentation, dated research preservation and durable publication are organized as a maintained public research record.
+- **Interactive AI and original digital experiences** — Synthicsoft World Engine · ARKFALL · BranchLedger: Original interactive browser worlds, fictional gameplay, environmental presentation, exploration, narrative progression and media personalization research.
+- **Accessibility and human interaction** — SwitchDraft · ArchiveCard · OutlineCraft: Practical local tools for two-switch text editing, readable archive copies, structured headings and accessible document presentation.
+- **Mathematical storage research** — Möbius Edge Storage · Rev A · Rev B: Original design studies extend a twisted-edge mathematical reader model; the software replay records 48 reachable sites versus 24 in the control.
+- **Visual and theoretical scientific research** — SynthicSpark · Synthesis · ATHOS: Geometric visualization, abstract topology and field structure, exact mathematical relationships and educational demonstrations.
+- **Historical engineering breadth** — RIVERS · KAIROS · ATHOS · The Rivers Era: A unified programme spanning software architecture, research planning, mathematics, evaluation, educational products and creative projects.
+
+[Explore the full capability showcase](SHOWCASE.md)
+
 ## Whole-body research and engineering portfolio
 
 **1,512 archived public release records · 59 DOI edition references · 15 historical work families.**
@@ -208,7 +227,7 @@ Synthicsoft Labs' research and development program addresses continuity, context
 ## Official showcase and discovery locations
 
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
-- Independent website mirror: https://oasis-cherry-fjord.pagey.site/
+- Independent website mirror: https://tulip-rush-rock.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml

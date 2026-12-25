@@ -2,6 +2,9 @@
 
 > Research and engineering portfolio of Synthicsoft Labs LLC and Adam Joseph Rivers, covering the historical public archive (1,512 records and 59 DOI references), research and development families, and recent tested releases.
 
+## Showcase
+- [2026 capability showcase](https://synthicsoft-labs-2026-showcase.deed.page/showcase.md): key AI, mathematical and software capabilities and achievements.
+
 ## Documents
 - [Portfolio](README.md): full portfolio overview.
 - [Machine-readable evidence](evidence.json): exact register counts and selected public documentation references.
@@ -16,7 +19,7 @@
 
 - Demonstrated next-generation AI engineering: https://synthicsoft-labs-2026-showcase.deed.page/#next-generation-ai
 
-- Independent mirror: https://oasis-cherry-fjord.pagey.site/
+- Independent mirror: https://tulip-rush-rock.pagey.site/
 
 - [Historical public release catalogue](catalogue.html): 1,512 archive cards over six workstreams, safe named records and complete category aggregates.
 - [Historical catalogue metadata](catalogue.json): full coverage counts, safe names, versions and provenance.

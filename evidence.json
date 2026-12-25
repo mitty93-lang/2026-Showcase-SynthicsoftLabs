@@ -52,7 +52,7 @@
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "795888a0149ca7e975ab41ea45d154f223a7af78607829e3accbf1e98e0fc783",
+  "portfolio_sha256": "67fbf5587d982670e1b8ae95402c2b8d0898ab2e0f8b9ef51976bc1704a39e21",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,
@@ -109,7 +109,7 @@
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
   "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
-  "independent_mirror": "https://oasis-cherry-fjord.pagey.site/",
+  "independent_mirror": "https://tulip-rush-rock.pagey.site/",
   "historical_release_catalogue": {
     "archive_cards": 1512,
     "workstreams": 6,
@@ -143,5 +143,79 @@
       "DeepThan0sSnap": 161,
       "TryHardToxin": 62
     }
-  }
+  },
+  "showcase_capabilities": [
+    {
+      "title": "Continuity, context and memory",
+      "programs": "KAIROS · RIVERS · Cathedral",
+      "summary": "Sustained context, accumulated research history, coherent work across interactions and a long-lived architecture for continuity. The Cathedral research explores preservation of continuity between exchanges.",
+      "status": "Architecture and research documentation"
+    },
+    {
+      "title": "Reasoning and mathematical intelligence",
+      "programs": "ATHOS · Rivers Metric · RSHL · SynthicSpark",
+      "summary": "Original research on formal reasoning, geometric structure, symbolic relationships and mathematical consistency. Released arithmetic and combinatorial software demonstrates exact, independently checkable results.",
+      "status": "Mathematical research and released software"
+    },
+    {
+      "title": "Autonomous research and software engineering",
+      "programs": "SUARL · TheRiversEra · StackWeft",
+      "summary": "A 50-stage research and engineering lifecycle, with recurring product development, qualification, documentation, publication and archival work. The December 25 register alone records 96 delivered or qualified entries.",
+      "status": "Documented lifecycle and release results"
+    },
+    {
+      "title": "Coordination and sustained engineering",
+      "programs": "Long Table · ALETHEIA · MACHINA",
+      "summary": "Research into organizing work across multiple objectives, preserving interaction context and documenting coordination across research and engineering families.",
+      "status": "Architecture and workflow research"
+    },
+    {
+      "title": "Continuous evaluation and correction",
+      "programs": "PhallusCounter · Conversation Practice",
+      "summary": "A structured response-quality taxonomy grew to 197 categories. The offline outcome scoreboard and synthetic conversation practice tools produce inspectable performance records.",
+      "status": "Released evaluation tools and rubric"
+    },
+    {
+      "title": "Structured data and research workflows",
+      "programs": "StackWeft · ContextParcel · PaperIndex · LessonWeave",
+      "summary": "Local software products for arranging information, bibliographic organization, classroom exercises, document construction and reproducible exports.",
+      "status": "Versioned software releases"
+    },
+    {
+      "title": "Research publication and provenance",
+      "programs": "SynthicForce · Rivers Archive · GrantReceipt",
+      "summary": "Authorship, bibliographic records, versioned documentation, dated research preservation and durable publication are organized as a maintained public research record.",
+      "status": "Public archive and publication records"
+    },
+    {
+      "title": "Interactive AI and original digital experiences",
+      "programs": "Synthicsoft World Engine · ARKFALL · BranchLedger",
+      "summary": "Original interactive browser worlds, fictional gameplay, environmental presentation, exploration, narrative progression and media personalization research.",
+      "status": "Browser demonstrations and documented projects"
+    },
+    {
+      "title": "Accessibility and human interaction",
+      "programs": "SwitchDraft · ArchiveCard · OutlineCraft",
+      "summary": "Practical local tools for two-switch text editing, readable archive copies, structured headings and accessible document presentation.",
+      "status": "Released software and documented controls"
+    },
+    {
+      "title": "Mathematical storage research",
+      "programs": "Möbius Edge Storage · Rev A · Rev B",
+      "summary": "Original design studies extend a twisted-edge mathematical reader model; the software replay records 48 reachable sites versus 24 in the control.",
+      "status": "Engineering design and software-model result"
+    },
+    {
+      "title": "Visual and theoretical scientific research",
+      "programs": "SynthicSpark · Synthesis · ATHOS",
+      "summary": "Geometric visualization, abstract topology and field structure, exact mathematical relationships and educational demonstrations.",
+      "status": "Documented mathematical work"
+    },
+    {
+      "title": "Historical engineering breadth",
+      "programs": "RIVERS · KAIROS · ATHOS · The Rivers Era",
+      "summary": "A unified programme spanning software architecture, research planning, mathematics, evaluation, educational products and creative projects.",
+      "status": "Historical work families and 1,512 archive records"
+    }
+  ]
 }
