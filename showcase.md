@@ -14,7 +14,7 @@ A year of original AI research, mathematical systems, continuous product enginee
 Synthicsoft Labs brings an extensive body of work together around the central engineering challenges of advanced AI: reasoning, persistent context, memory, coordinated work, evaluation, interoperability, continuous improvement, and reliable delivery. The 2026 showcase presents the frameworks, software, research outcomes and demonstrations that make up that program.
 
 
-[Explore individual projects: what they do, their applications and accomplishments](PROJECTS.md)
+[Explore individual projects: what they do, their applications and accomplishments](projects.html)
 
 ## 2026 capabilities and achievements
 
@@ -112,8 +112,8 @@ A unified programme spanning software architecture, research planning, mathemati
 ## The full body of work
 Explore the research family map, public demonstrations, release register and searchable historical catalogue.
 
-- [Research and development families](WORK-FAMILIES.md)
-- [Historical catalogue](HISTORICAL-CATALOGUE.md)
+- [Research and development families](work-families.md)
+- [Historical catalogue](catalogue.html)
 - [Public showcase](https://synthicsoft-labs-2026-showcase.deed.page/)
 
 ## Official Synthicsoft Labs destinations

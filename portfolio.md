@@ -1,4 +1,4 @@
-# 2026-Showcase-SynthicsoftLabs
+# SYNTHICSOFT LABS LLC
 
 ## The frontier AI engineering challenge. The Synthicsoft Labs 2026 portfolio.
 
@@ -17,61 +17,19 @@ KAIROS and RIVERS address continuity and reasoning; ATHOS, the Rivers Metric and
 
 - [Independent showcase mirror](https://pigeon-lemon-moss.pagey.site/)
 
-@SynthicsoftLabs 2026 Showcase - AI / ML / Reasoning / Context / Memory / RSI/ AGI / Etc
 
-# SYNTHICSOFT LABS LLC
-
-[Explore individual projects: what they do, their applications and accomplishments](PROJECTS.md)
+[Explore individual projects: what they do, their applications and accomplishments](projects.html)
 
 ## Research and engineering capability portfolio
 
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**  
 2026 portfolio edition · December 25, 2026. Research, engineering and historical release record.
 
-
-## Visual showcase
-
-### SynthicForce enterprise workforce
-
-![SynthicForce enterprise workforce](infographic-synthicforce.svg)
-
-Company-wide workforce automation, with documented content and publication results.
-
-### Intelligence research portfolio
-
-![Six capability areas across the named Synthicsoft Labs projects.](infographic-intelligence.svg)
-
-Six capability areas across the named Synthicsoft Labs projects.
-
-### From research to release
-
-![SUARL, the company’s documented research and engineering lifecycle.](infographic-suar-l.svg)
-
-SUARL, the company’s documented research and engineering lifecycle.
-
-### Mathematical structure
-
-![The regular 600-cell geometry associated with SynthicSpark’s mathematical work.](infographic-geometry.svg)
-
-The regular 600-cell geometry associated with SynthicSpark’s mathematical work.
-
-### Portfolio at a glance
-
-![Published archive, bibliography and individual showcase profiles.](infographic-portfolio.svg)
-
-Published archive, bibliography and individual showcase profiles.
-
-### Mathematical storage research
-
-![Reach results from the documented Möbius Edge Storage software-model study.](infographic-mobius.svg)
-
-Reach results from the documented Möbius Edge Storage software-model study.
-
 ## 2026 Showcase — Engineering capabilities for next-generation AI
 
 **SynthicForce — Enterprise workforce automation.** SynthicForce is Synthicsoft Labs’ autonomous enterprise workforce platform: a coordinated fleet of AI workers for business functions and end-to-end company workflows. It brings assignments, departmental work, output preparation, review, and delivery into a common operating environment. The December 17 SynthicForce engineering record includes a versioned workforce package, completed content-agent drafting workflows for social and newsletter material, a two-channel publication preview, and a verified live publication receipt. The enterprise workforce program is the wider product mission.
 
-[Explore SynthicForce](PROJECTS.md#synthicforce--enterprise-workforce-automation)
+[Explore SynthicForce](projects.html#synthicforce)
 
 
 Synthicsoft Labs brings an extensive body of work together around the central engineering challenges of advanced AI: reasoning, persistent context, memory, coordinated work, evaluation, interoperability, continuous improvement, and reliable delivery. The 2026 showcase presents the frameworks, software, research outcomes and demonstrations that make up that program.
@@ -89,19 +47,17 @@ Synthicsoft Labs brings an extensive body of work together around the central en
 - **Visual scientific and mathematical research** — SynthicSpark · Synthesis · ATHOS: Geometric visualization, abstract topology and field structure, exact mathematical relationships and educational demonstrations.
 - **Historical engineering breadth** — RIVERS · KAIROS · ATHOS · The Rivers Era: A unified programme spanning software architecture, research planning, mathematics, evaluation, educational products and creative projects.
 
-[Explore the full capability showcase](SHOWCASE.md)
+[Explore the full capability showcase](showcase.md)
 
 ## Whole-body research and engineering portfolio
 
-**Archive edition, December 25, 2026: 1,512 public release records · 59 DOI edition references · 15 historical work families.**
-
-[Current public archive counts](portfolio-stats.json) are maintained as new verified releases are archived.
+**1,512 archived public release records · 59 DOI edition references · 15 historical work families.**
 
 The Synthicsoft Labs portfolio spans AI architecture, reasoning, context, memory, continuity, mathematical research, software engineering, accessibility, creative applications, interactive worlds, research publishing and archival preservation. The historical work-directory inventories and complete preserved archive extend across the research program, while the December 25 morning register is a recent reporting interval.
 
-- [Historical catalogue](HISTORICAL-CATALOGUE.md) · [Browsable online catalogue](https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html)
+- [Historical catalogue and work families](https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html)
 - [Historical catalogue (machine-readable)](https://synthicsoft-labs-2026-showcase.deed.page/history.json)
-- [Research and development family map](WORK-FAMILIES.md)
+- [Research and development family map](work-families.md)
 - [Public archive](https://charm-mercury-valley.pagey.site/)
 - The current TheRiversEra and StackWeft release indices contain 629 and 327 versioned records respectively; archive and index records overlap and are not added together.
 

@@ -6,7 +6,7 @@
 - [2026 capability showcase](https://synthicsoft-labs-2026-showcase.deed.page/showcase.md): key AI, mathematical and software capabilities and achievements.
 
 ## Documents
-- [Portfolio](README.md): full portfolio overview.
+- [Portfolio](portfolio.md): full portfolio overview.
 - [Machine-readable evidence](evidence.json): exact register counts and selected public documentation references.
 - [Citation metadata](CITATION.cff): attribution.
 
@@ -41,9 +41,3 @@
 - [2026 visual showcase](https://synthicsoft-labs-2026-showcase.deed.page/#infographics): public, public-facing summaries of projects and recorded results.
 
 - [Current public archive counts](https://raw.githubusercontent.com/mitty93-lang/2026-Showcase-SynthicsoftLabs/main/portfolio-stats.json): refreshed from verified archive editions.
-
-## Current interactive showcase
-- https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site
-- https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html
-- https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/#infographics
-- https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs/blob/main/PORTFOLIO.md
