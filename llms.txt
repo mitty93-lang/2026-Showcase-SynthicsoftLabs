@@ -15,3 +15,5 @@
 - Citation: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff
 
 - Demonstrated next-generation AI engineering: https://synthicsoft-labs-2026-showcase.deed.page/#next-generation-ai
+
+- Independent mirror: https://lark-calm-granite.pagey.site/

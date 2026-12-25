@@ -108,5 +108,6 @@
   "canonical_repository": "https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs",
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
-  "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json"
+  "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
+  "independent_mirror": "https://lark-calm-granite.pagey.site/"
 }

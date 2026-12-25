@@ -1,0 +1,16 @@
+# Discover Synthicsoft Labs 2026 Showcase
+
+
+## Official showcase and discovery locations
+
+- Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
+- Independent website mirror: https://lark-calm-granite.pagey.site/
+- Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
+- Public archive: https://charm-mercury-valley.pagey.site/
+- Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml
+- AI discovery: https://synthicsoft-labs-2026-showcase.deed.page/llms.txt
+- Public catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
+- Evidence summary: https://synthicsoft-labs-2026-showcase.deed.page/evidence.json
+- Citation metadata: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff
+
+The canonical website provides indexable HTML, a sitemap, robots.txt, canonical URL, structured Schema.org metadata, Open Graph metadata, a public release catalogue, citation metadata and an AI-readable llms.txt. The mirror references the canonical website.

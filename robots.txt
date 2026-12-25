@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml

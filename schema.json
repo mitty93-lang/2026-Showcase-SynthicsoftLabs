@@ -1,0 +1,406 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://synthicsoftlabs.com/#organization",
+      "name": "Synthicsoft Labs LLC",
+      "url": "https://synthicsoftlabs.com/",
+      "founder": {
+        "@type": "Person",
+        "name": "Adam Joseph Rivers",
+        "url": "https://www.linkedin.com/in/adamriverssynthicceo"
+      },
+      "sameAs": [
+        "https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs",
+        "https://www.linkedin.com/company/synthicsoft-labs",
+        "https://github.com/SynthicsoftLabs"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://synthicsoft-labs-2026-showcase.deed.page/#portfolio",
+      "url": "https://synthicsoft-labs-2026-showcase.deed.page/",
+      "name": "Synthicsoft Labs 2026 Showcase",
+      "description": "Research, engineering capability portfolio, documented mathematical work, software releases, qualification results and research archive.",
+      "datePublished": "2026-12-25",
+      "creator": {
+        "@type": "Person",
+        "name": "Adam Joseph Rivers"
+      },
+      "publisher": {
+        "@id": "https://synthicsoftlabs.com/#organization"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 72,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "ATHOS PartLength Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "RowBoundary Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "ATHOS TriangleArea Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "WeekBoundary Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "ATHOS TreeSubset Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "WeightStatus Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "ATHOS BandEquation Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "CenterShift Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "ATHOS MomentCards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "FrameFraction Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "ATHOS ColorCount Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "TagShape Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "ATHOS BeadRun Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "ShareCards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "ATHOS DeltaBalance Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "DecimalView Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "ATHOS MeanStrip Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "LetterPair Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "ATHOS TripleCards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "FourFill Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "name": "ATHOS GapRatio Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "name": "FieldCards Classroom Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "name": "ATHOS CommonFactor Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "name": "GlyphRows Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "name": "ATHOS SignedDivide Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "name": "LevelJump Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 27,
+            "name": "ATHOS SquareSplit Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
+            "name": "RoundBand Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 29,
+            "name": "ATHOS ScaleSubtract Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 30,
+            "name": "FractionBlend Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 31,
+            "name": "ATHOS DivideChain Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 32,
+            "name": "MonthStrip Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 33,
+            "name": "ATHOS CoefficientStep Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 34,
+            "name": "HexPlace Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 35,
+            "name": "ATHOS NestedCount Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 36,
+            "name": "LabelOrder Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 37,
+            "name": "ATHOS AdjacentMean Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 38,
+            "name": "NeighborProduct Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 39,
+            "name": "ATHOS EvenPair Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 40,
+            "name": "EvenStrip Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 41,
+            "name": "ATHOS SignSkip Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 42,
+            "name": "CountSquare Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 43,
+            "name": "ATHOS DiffStep Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 44,
+            "name": "ZeroEdge Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 45,
+            "name": "ATHOS MirrorPower Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 46,
+            "name": "ExtremaCards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 47,
+            "name": "ATHOS WholeCheck Cards"
+          },
+          {
+            "@type": "ListItem",
+            "position": 48,
+            "name": "UnitLead Cards Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 49,
+            "name": "CoverTiles Classroom Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 50,
+            "name": "LogicCards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 51,
+            "name": "LuminanceCards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 52,
+            "name": "ParallelOrder Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 53,
+            "name": "WordLayers Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 54,
+            "name": "MultiplicityCards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 55,
+            "name": "TitleMark Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 56,
+            "name": "DistanceBand Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 57,
+            "name": "TokenPattern Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 58,
+            "name": "OrdinalShapes Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 59,
+            "name": "EscapeCards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 60,
+            "name": "TagSet Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 61,
+            "name": "KeyPath Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 62,
+            "name": "Triplet Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 63,
+            "name": "Millionth Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 64,
+            "name": "JsonLength Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 65,
+            "name": "OffsetRatio Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 66,
+            "name": "AlnumRun Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 67,
+            "name": "Coordinate Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 68,
+            "name": "PlaceWidth Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 69,
+            "name": "AsciiForm Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 70,
+            "name": "EarlierSet Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 71,
+            "name": "PairTriangle Cards Classroom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 72,
+            "name": "SixtyPlace Cards Classroom"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs",
+        "https://lark-calm-granite.pagey.site/"
+      ]
+    }
+  ]
+}

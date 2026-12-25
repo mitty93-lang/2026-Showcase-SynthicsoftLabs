@@ -191,3 +191,16 @@ Synthicsoft Labs' research and development program addresses continuity, context
 **Verified achievements in this portfolio:** versioned original software products; a 50-stage documented SUARL lifecycle; independently checked mathematical and structured-data outcomes; persistent release and research records; verified public distribution; systematized response-quality evaluation; mathematically modeled original research; and documented interactive software demonstrations.
 
 **Engineering program:** RIVERS integrates continuity and reasoning objectives; KAIROS research addresses persistent context; Long Table preserves coordinated research records; ATHOS advances formal mathematical work; SUARL connects discovery, implementation, qualification, delivery and recovery. These are the architectural and engineering capabilities presented in this showcase.
+
+
+## Official showcase and discovery locations
+
+- Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
+- Independent website mirror: https://lark-calm-granite.pagey.site/
+- Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
+- Public archive: https://charm-mercury-valley.pagey.site/
+- Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml
+- AI discovery: https://synthicsoft-labs-2026-showcase.deed.page/llms.txt
+- Public catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
+- Evidence summary: https://synthicsoft-labs-2026-showcase.deed.page/evidence.json
+- Citation metadata: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff
