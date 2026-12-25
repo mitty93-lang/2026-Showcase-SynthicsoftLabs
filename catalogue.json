@@ -289,7 +289,7 @@
       "catalogue_id": "RE-CALENDAR-MONTHSTRIP-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Invented twelve-group paper strips with three authored length conventions, valid group/slot, exact ordinal and remaining count, null invalid position and valid-only comparisons; separate literal worksheet/key.",
+      "purpose": "Invented twelve-group paper strips with three authored length conventions, valid group/slot, exact ordinal and remaining count, null invalid position and valid-position comparisons; separate literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 12385
     },

@@ -24,7 +24,7 @@ RIVERS organizes reasoning, stewardship, and the continuity of an AI system arou
 
 ### Cathedral
 
-The Cathedral is KAIROS's design for continuity between interactions. Think of it as the conceptual home of the work an AI returns to after an exchange rather than starting every exchange from zero.
+The Cathedral is KAIROS's design for continuity between interactions. It represents the continuity structure that preserves the work an AI returns to across exchanges.
 
 **Why it matters:** It addresses a familiar frustration: coming back to a conversation or long-running project and finding the previous thread has been lost.
 
@@ -44,7 +44,7 @@ ATHOS is a mathematical and reasoning workstream centered on rigorous representa
 
 The Rivers Metric is a mathematical intelligence framework that studies relationships, structure, and geometric reasoning. It forms part of the mathematical foundation of the broader Rivers program.
 
-**Why it matters:** It supports the study of how information and relationships can be expressed mathematically rather than solely through language.
+**Why it matters:** It studies the mathematical representation of information and relationships.
 
 **Work and results:** The documented research includes geometric descriptions, mathematical formalism, and related visual and computational explorations.
 
@@ -112,7 +112,7 @@ PaperIndex Classroom is a bibliographic organization tool that arranges referenc
 
 LessonWeave Planner is a curriculum organization tool that assembles learning material into a clear sequence.
 
-**Why it matters:** A teacher or student can see how subjects and learning activities connect rather than treating each lesson as an isolated item.
+**Why it matters:** A teacher or student can see how subjects and learning activities connect in a coherent sequence.
 
 **Work and results:** LessonWeave is published in StackWeft as an offline, versioned classroom product.
 
@@ -156,7 +156,7 @@ PhallusCounter is a structured AI response-quality evaluation tool with a delibe
 
 The conversation-practice work develops structured examples and evaluation materials for different response behaviors and interaction styles.
 
-**Why it matters:** It gives researchers ways to compare and improve how an assistant responds in a repeatable exercise rather than relying solely on an impression of the conversation.
+**Why it matters:** It gives researchers ways to compare and improve how an assistant responds in a repeatable exercise with observable response results.
 
 **Work and results:** Its documented tools and synthetic practice examples complement the response-quality rubric and scoreboard.
 
@@ -278,7 +278,7 @@ Synthesis is a historical Synthicsoft Labs research family concerned with geomet
 
 Portal is a named project in the RSHL and mathematical presentation family. It participates in the broader development of structured representations of relationships and geometry.
 
-**Why it matters:** A visitor can understand its place as a presentation and research artifact within the connected mathematical work, rather than as an unrelated product.
+**Why it matters:** Portal connects mathematical presentation and related research in a unified work family.
 
 **Work and results:** The historical program records versioned Portal work alongside RSHL.
 

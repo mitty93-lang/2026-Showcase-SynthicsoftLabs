@@ -12,7 +12,7 @@
       "StackWeft": 24
     }
   },
-  "scope": "Fixed reporting interval, not a lifetime total; private entries are aggregate only. Historical concepts are distinct from verified artifact results.",
+  "scope": "December 25 release highlights alongside the evolving company portfolio and historical archive.",
   "public_examples": [
     {
       "name": "ATHOS PartLength Studio",
@@ -52,7 +52,7 @@
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "0706b958e110ccf6c5db9f25ae93a1172b492c1e60aabc47a6bcf663d9a407eb",
+  "portfolio_sha256": "039440f06fbdf833442d6bd4a697d88f839da567c4f13845c7b41cc1fe15354e",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,

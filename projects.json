@@ -22,7 +22,7 @@
     {
       "name": "Cathedral",
       "category": "Continuity, context and memory",
-      "what": "The Cathedral is KAIROS's design for continuity between interactions. Think of it as the conceptual home of the work an AI returns to after an exchange rather than starting every exchange from zero.",
+      "what": "The Cathedral is KAIROS's design for continuity between interactions. It represents the continuity structure that preserves the work an AI returns to across exchanges.",
       "relevance": "It addresses a familiar frustration: coming back to a conversation or long-running project and finding the previous thread has been lost.",
       "work": "The Cathedral is documented within KAIROS continuity discussions and architecture work.",
       "id": "cathedral"
@@ -39,7 +39,7 @@
       "name": "Rivers Metric",
       "category": "Reasoning and mathematical intelligence",
       "what": "The Rivers Metric is a mathematical intelligence framework that studies relationships, structure, and geometric reasoning. It forms part of the mathematical foundation of the broader Rivers program.",
-      "relevance": "It supports the study of how information and relationships can be expressed mathematically rather than solely through language.",
+      "relevance": "It studies the mathematical representation of information and relationships.",
       "work": "The documented research includes geometric descriptions, mathematical formalism, and related visual and computational explorations.",
       "id": "rivers-metric"
     },
@@ -119,7 +119,7 @@
       "name": "Conversation Practice",
       "category": "Continuous evaluation and correction",
       "what": "The conversation-practice work develops structured examples and evaluation materials for different response behaviors and interaction styles.",
-      "relevance": "It gives researchers ways to compare and improve how an assistant responds in a repeatable exercise rather than relying solely on an impression of the conversation.",
+      "relevance": "It gives researchers ways to compare and improve how an assistant responds in a repeatable exercise with observable response results.",
       "work": "Its documented tools and synthetic practice examples complement the response-quality rubric and scoreboard.",
       "id": "conversation-practice"
     },
@@ -143,7 +143,7 @@
       "name": "LessonWeave",
       "category": "Structured data and research workflows",
       "what": "LessonWeave Planner is a curriculum organization tool that assembles learning material into a clear sequence.",
-      "relevance": "A teacher or student can see how subjects and learning activities connect rather than treating each lesson as an isolated item.",
+      "relevance": "A teacher or student can see how subjects and learning activities connect in a coherent sequence.",
       "work": "LessonWeave is published in StackWeft as an offline, versioned classroom product.",
       "id": "lessonweave"
     },
@@ -247,7 +247,7 @@
       "name": "Portal",
       "category": "Visual scientific and mathematical research",
       "what": "Portal is a named project in the RSHL and mathematical presentation family. It participates in the broader development of structured representations of relationships and geometry.",
-      "relevance": "A visitor can understand its place as a presentation and research artifact within the connected mathematical work, rather than as an unrelated product.",
+      "relevance": "Portal connects mathematical presentation and related research in a unified work family.",
       "work": "The historical program records versioned Portal work alongside RSHL.",
       "id": "portal"
     },
