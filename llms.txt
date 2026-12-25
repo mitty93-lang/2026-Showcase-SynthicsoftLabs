@@ -13,7 +13,7 @@
 ## Canonical discovery
 - Portfolio: https://synthicsoft-labs-2026-showcase.deed.page/
 - Repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
-- December 25 release highlights: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
+- public release documentation: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Citation: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff
 
