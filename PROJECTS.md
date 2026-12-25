@@ -62,7 +62,7 @@ SynthicSpark is an original mathematical model concerned with geometry, field re
 
 **Why it matters:** A visitor can picture it as a way to explore an intricate connected geometry through visual models and mathematical descriptions, bringing abstract structure into a form people can study.
 
-**Work and results:** Its documented work includes a geometric and field-model formulation, visualization, simulations, and an archive of related research. The regular 600-cell has 120 vertices, 720 edges, 1,200 triangular faces and 600 tetrahedral cells.
+**Work and results:** Its work includes geometric and field-model formulation, visualization, software simulations, and related published mathematics. The documented simulation record reports 65 passing tests and 13 passing consistency checks. The regular 600-cell has 120 vertices, 720 edges, 1,200 triangular faces and 600 tetrahedral cells.
 
 ## Autonomous research and software engineering
 
@@ -264,13 +264,13 @@ Rev B extends the documented Möbius storage-medium design with an expandable re
 
 **Work and results:** The Rev B design and associated reader documentation are preserved in the original research archive.
 
-## Visual and theoretical scientific research
+## Visual scientific and mathematical research
 
 ### Synthesis
 
 Synthesis is a historical Synthicsoft Labs research family concerned with geometry, topology, mathematical continuity, and their presentation within the broader research program.
 
-**Why it matters:** It connects mathematical structures and original visual explanations across the company's theoretical work.
+**Why it matters:** It connects mathematical structures and original visual explanations across the company's mathematical modeling work.
 
 **Work and results:** Synthesis appears in the documented work-family inventory alongside SynthicSpark, RSHL, and other formal research.
 
@@ -304,4 +304,4 @@ CartonGrid is a documented document-planning and inventory workflow project.
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://linen-mink-charm.pagey.site/)
+- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)

@@ -52,7 +52,7 @@
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "df820d6eeb97023ef1f8c2d8a7130bf6c7dc2c4d2ab1db60ca164304939296bc",
+  "portfolio_sha256": "334fa2c2cb4c96f7fed0ba8ecaa41c6a870ecfaaad3de7874d2d4fc915f44719",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,
@@ -109,7 +109,7 @@
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
   "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
-  "independent_mirror": "https://linen-mink-charm.pagey.site/",
+  "independent_mirror": "https://blossom-gem-wave.pagey.site/",
   "historical_release_catalogue": {
     "archive_cards": 1512,
     "workstreams": 6,
@@ -206,7 +206,7 @@
       "status": "Engineering design and software-model result"
     },
     {
-      "title": "Visual and theoretical scientific research",
+      "title": "Visual scientific and mathematical research",
       "programs": "SynthicSpark · Synthesis · ATHOS",
       "summary": "Geometric visualization, abstract topology and field structure, exact mathematical relationships and educational demonstrations.",
       "status": "Documented mathematical work"

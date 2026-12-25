@@ -81,7 +81,7 @@ Original design studies extend a twisted-edge mathematical reader model; the sof
 
 *Engineering design and software-model result.*
 
-### Visual and theoretical scientific research
+### Visual scientific and mathematical research
 **SynthicSpark · Synthesis · ATHOS**
 
 Geometric visualization, abstract topology and field structure, exact mathematical relationships and educational demonstrations.
@@ -106,4 +106,4 @@ Explore the research family map, public demonstrations, release register and sea
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://linen-mink-charm.pagey.site/)
+- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)

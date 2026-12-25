@@ -2,7 +2,7 @@
 **Adam Joseph Rivers, CEO & Founder.** Research and engineering across the documented history of Synthicsoft Labs.
 
 ## Research and development families
-- **Synthic Spark and mathematical geometry.** Original theoretical field/geometry model, mathematical constants, 600-cell structure, membrane equations, and visual explanations. Documented theoretical research; no claim of established cosmological or physical validation.
+- **Synthic Spark and mathematical geometry.** Original mathematical field and geometry model, mathematical constants, 600-cell structure, membrane equations, and visual explanations. Mathematical model documentation, visualization, and computational studies.
 - **Long Table and synthesis.** Classification, organization, topology and mathematical continuity across complex research collections. Design and explanatory documents.
 - **Software architecture research.** Distributed and modular software design, architectural interfaces, extensibility, program continuity and documentation (historical HydraNet/AbzuNet, RIVERS/KAIROS/ATHOS and MACHINA/ALETHEIA families). Conceptual architecture and provenance; no private implementation or operational capability claims.
 - **RSHL, Portal and Nessy.** The mathematical stability and presentation family, with additional documented research workstreams. Treat Nessy as a named historical research family without asserting specific unverified functionality.
@@ -31,4 +31,4 @@ A historical December 19 work directory records 37 public links and 59 DOI editi
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://linen-mink-charm.pagey.site/)
+- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)

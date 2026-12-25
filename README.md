@@ -2,13 +2,13 @@
 
 [![Synthicsoft Labs official wordmark](brand-logo.png)](https://synthicsoftlabs.com/)
 
-**[Visit the branded 2026 Showcase](https://linen-mink-charm.pagey.site/)**
+**[Visit the branded 2026 Showcase](https://blossom-gem-wave.pagey.site/)**
 
 ## Official Synthicsoft Labs destinations
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://linen-mink-charm.pagey.site/)
+- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)
 
 @SynthicsoftLabs 2026 Showcase - AI / ML / Reasoning / Context / Memory / RSI/ AGI / Etc
 
@@ -35,7 +35,7 @@ Synthicsoft Labs brings an extensive body of work together around the central en
 - **Interactive AI and original digital experiences** — Synthicsoft World Engine · ARKFALL · BranchLedger: Original interactive browser worlds, game-world, environmental presentation, exploration, narrative progression and media personalization research.
 - **Accessibility and human interaction** — SwitchDraft · ArchiveCard · OutlineCraft: Practical local tools for two-switch text editing, readable archive copies, structured headings and accessible document presentation.
 - **Mathematical storage research** — Möbius Edge Storage · Rev A · Rev B: Original design studies extend a twisted-edge mathematical reader model; the software replay records 48 reachable sites versus 24 in the control.
-- **Visual and theoretical scientific research** — SynthicSpark · Synthesis · ATHOS: Geometric visualization, abstract topology and field structure, exact mathematical relationships and educational demonstrations.
+- **Visual scientific and mathematical research** — SynthicSpark · Synthesis · ATHOS: Geometric visualization, abstract topology and field structure, exact mathematical relationships and educational demonstrations.
 - **Historical engineering breadth** — RIVERS · KAIROS · ATHOS · The Rivers Era: A unified programme spanning software architecture, research planning, mathematics, evaluation, educational products and creative projects.
 
 [Explore the full capability showcase](SHOWCASE.md)
@@ -81,7 +81,7 @@ The recurring release practice is visible across mathematical education, documen
 The wider portfolio includes original research, engineering design, product demonstrators and measurement tools. The following tracks complement the classroom release register and represent different evidence levels.
 
 ### SynthicSpark: mathematical structure
-SynthicSpark describes research into mathematical structure using the regular four-dimensional 600-cell and related geometric invariants. The established abstract geometry includes 120 vertices, 720 edges, 1,200 triangular faces and 600 tetrahedral cells. The first-party historical description identifies this structural research and associated formalism. Evidence category: documented mathematical and theoretical research; empirical physical interpretation is a separate research question.
+SynthicSpark is an original mathematical field and geometry model using the regular four-dimensional 600-cell and related geometric invariants, with model visualization and computational studies. The established abstract geometry includes 120 vertices, 720 edges, 1,200 triangular faces and 600 tetrahedral cells. The program includes structural formalism, documented computational studies and a collection of visual explanations. Evidence category: mathematical field modeling and computational studies.
 
 ### Möbius Edge Storage Medium, Rev A and Rev B
 This original engineering design explores a continuous reading path across the two familiar edge runs of a half-twisted strip, and an expandable cartridge concept that preserves existing logical addresses. Rev A documents the reference design; Rev B extends the architecture and supplies a persistent offline host model. A recorded feasibility replay compared the modeled fixed-reader control (24/48 addressable sites) with the half-twisted design (48/48 reachable sites). Evidence category: versioned design documentation and software-model verification; fabricated media, physical throughput and density remain separate validation objectives.
@@ -241,7 +241,7 @@ Synthicsoft Labs' research and development program addresses continuity, context
 ## Official showcase and discovery locations
 
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
-- Independent website mirror: https://linen-mink-charm.pagey.site/
+- Independent website mirror: https://blossom-gem-wave.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml

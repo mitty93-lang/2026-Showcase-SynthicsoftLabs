@@ -56,7 +56,7 @@
       "category": "Reasoning and mathematical intelligence",
       "what": "SynthicSpark is an original mathematical model concerned with geometry, field relationships, and the structure of space. Its geometric foundation includes the regular four-dimensional 600-cell.",
       "relevance": "A visitor can picture it as a way to explore an intricate connected geometry through visual models and mathematical descriptions, bringing abstract structure into a form people can study.",
-      "work": "Its documented work includes a geometric and field-model formulation, visualization, simulations, and an archive of related research. The regular 600-cell has 120 vertices, 720 edges, 1,200 triangular faces and 600 tetrahedral cells.",
+      "work": "Its work includes geometric and field-model formulation, visualization, software simulations, and related published mathematics. The documented simulation record reports 65 passing tests and 13 passing consistency checks. The regular 600-cell has 120 vertices, 720 edges, 1,200 triangular faces and 600 tetrahedral cells.",
       "id": "synthicspark"
     },
     {
@@ -237,15 +237,15 @@
     },
     {
       "name": "Synthesis",
-      "category": "Visual and theoretical scientific research",
+      "category": "Visual scientific and mathematical research",
       "what": "Synthesis is a historical Synthicsoft Labs research family concerned with geometry, topology, mathematical continuity, and their presentation within the broader research program.",
-      "relevance": "It connects mathematical structures and original visual explanations across the company's theoretical work.",
+      "relevance": "It connects mathematical structures and original visual explanations across the company's mathematical modeling work.",
       "work": "Synthesis appears in the documented work-family inventory alongside SynthicSpark, RSHL, and other formal research.",
       "id": "synthesis"
     },
     {
       "name": "Portal",
-      "category": "Visual and theoretical scientific research",
+      "category": "Visual scientific and mathematical research",
       "what": "Portal is a named project in the RSHL and mathematical presentation family. It participates in the broader development of structured representations of relationships and geometry.",
       "relevance": "A visitor can understand its place as a presentation and research artifact within the connected mathematical work, rather than as an unrelated product.",
       "work": "The historical program records versioned Portal work alongside RSHL.",
@@ -253,7 +253,7 @@
     },
     {
       "name": "Nessy",
-      "category": "Visual and theoretical scientific research",
+      "category": "Visual scientific and mathematical research",
       "what": "Nessy is a named research workstream preserved in the Synthicsoft Labs historical portfolio.",
       "relevance": "It belongs to the broader collection of research and engineering initiatives that support the company's intelligence and mathematical development program.",
       "work": "Nessy is represented in the original project-family inventory.",
