@@ -1,0 +1,112 @@
+{
+  "title": "Synthicsoft Labs LLC Research and engineering capability portfolio",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "reporting_snapshot": "2026-12-25 morning release register",
+  "register": {
+    "verified_public_releases": 72,
+    "independently_qualified_private_products": 24,
+    "total_entries": 96,
+    "public_workstreams": {
+      "The Rivers Era / ATHOS": 24,
+      "The Rivers Era / other": 24,
+      "StackWeft": 24
+    }
+  },
+  "scope": "Fixed reporting interval, not a lifetime total; private entries are aggregate only. Historical concepts are distinct from verified artifact results.",
+  "public_examples": [
+    {
+      "name": "ATHOS PartLength Studio",
+      "documentation": "https://github.com/mitty93-lang/TheRiversEra/blob/f0462255bfefb336d32e156695fd0e2b6ebe7c8f/releases/RE-ATHOS-RESEARCH-001-PARTLENGTH/v0.1.0/README.md",
+      "catalogue_id": "RE-ATHOS-RESEARCH-001-PARTLENGTH",
+      "evidence": "Exact finite counting of invented classroom number arrangements; eight native tests and 210 separate exact reference profiles."
+    },
+    {
+      "name": "ATHOS ScaleSubtract Cards",
+      "documentation": "https://github.com/mitty93-lang/TheRiversEra/blob/f0462255bfefb336d32e156695fd0e2b6ebe7c8f/releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/v0.1.0/README.md",
+      "catalogue_id": "RE-ATHOS-BASIS-SCALESUBTRACT-001",
+      "evidence": "Exact signed-number transformations and restoration; four native tests, 109,375 builder arithmetic cases and 3,500 independent references."
+    },
+    {
+      "name": "FractionBlend Cards Studio",
+      "documentation": "https://github.com/mitty93-lang/TheRiversEra/blob/f0462255bfefb336d32e156695fd0e2b6ebe7c8f/releases/RE-LEARN-FRACTIONBLEND-001/v0.1.0/README.md",
+      "catalogue_id": "RE-LEARN-FRACTIONBLEND-001",
+      "evidence": "Explicit invented fraction strips and copy counts; separate row and copy means, undefined zero-copy result, 18,225 builder and 2,187 independent reference cases."
+    },
+    {
+      "name": "RowBoundary Cards Studio",
+      "documentation": "https://github.com/mitty93-lang/TheRiversEra/blob/f0462255bfefb336d32e156695fd0e2b6ebe7c8f/releases/RE-ARCHIVE-ROWBOUNDARYCARDS-001/v0.1.0/README.md",
+      "catalogue_id": "RE-ARCHIVE-ROWBOUNDARYCARDS-001",
+      "evidence": "Literal fictional classroom text-rendering and row boundaries; eight native tests and 80 separate manual comparisons."
+    },
+    {
+      "name": "ParallelOrder Classroom",
+      "documentation": "https://github.com/mitty93-lang/StackWeft/blob/8ad122ec9a6b281d71a7b3ade5a7d2f83accab4f/releases/parallelorder-classroom/v0.1.0/README.md",
+      "catalogue_id": "SW-28-06",
+      "evidence": "Classroom exercise for ordering fictional sequences."
+    },
+    {
+      "name": "Millionth Cards Classroom",
+      "documentation": "https://github.com/mitty93-lang/StackWeft/blob/8ad122ec9a6b281d71a7b3ade5a7d2f83accab4f/releases/millionth-cards-classroom/v0.1.0/README.md",
+      "catalogue_id": "SW-01-04",
+      "evidence": "Exact decimal-scale arithmetic exercise for fictional numbers."
+    }
+  ],
+  "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
+  "portfolio_sha256": "75831a41d0294a2bbd614c8335dd7d35f6fcc7a8fbf8e61329b1c864dd9d2ba4",
+  "historical_research": {
+    "SUARL": {
+      "design_stage_count": 50,
+      "status": "documented design concept; individual release outcomes separately evidenced"
+    },
+    "SynthicSpark": {
+      "status": "documented mathematical structural research",
+      "abstract_600_cell": {
+        "vertices": 120,
+        "edges": 720,
+        "triangular_faces": 1200,
+        "tetrahedral_cells": 600
+      }
+    },
+    "Mobius": {
+      "status": "documented engineering design and offline software model",
+      "modeled_fixed_reader_control_reachable": 24,
+      "modeled_half_twist_reachable": 48,
+      "modeled_sites": 48,
+      "documentation": [
+        "https://github.com/mitty93-lang/TheRiversEra/blob/e980fcc04890f587e6f6205e5e280f8c63f3a0ba/projects/mobius-storage-medium/README.md",
+        "https://github.com/mitty93-lang/TheRiversEra/blob/545eb9d0c77ea4c8b8a2d8c7bc0c7bd670cf76ed/projects/mobius-storage-medium/expandable-rev-b/README.md"
+      ]
+    },
+    "WorldEngine": {
+      "status": "archived public browser demonstrator deployment record; live availability not reverified",
+      "documentation": "https://synthic-world-engine.deed.page/"
+    },
+    "ReplyEvaluation": {
+      "status": "externally classified outcome scoreboard and synthetic practice evaluation",
+      "documentation": [
+        "https://github.com/mitty93-lang/StackWeft/blob/projects/phallus-counter/projects/phallus-counter/README.md",
+        "https://github.com/mitty93-lang/StackWeft/blob/main/projects/rivers-kairos-conversation-practice/PRACTICE-GUIDE.md"
+      ],
+      "label_matches": {
+        "intent_first": 12,
+        "always_direct": 7,
+        "always_joke": 3,
+        "held_out_cases": 12
+      }
+    },
+    "public_archive": {
+      "distinct_zenodo_doi_references": 59,
+      "status": "distinct DOI references counted in preserved archive snapshot, not resolver checks or new deposits",
+      "documentation": "https://synthicsoft-release-archive-8c41.deed.page/",
+      "selected_archived_citations": [
+        "10.5281/zenodo.25285183",
+        "10.5281/zenodo.25282997"
+      ]
+    }
+  },
+  "canonical_portfolio": "https://synthicsoft-labs-2026-showcase.deed.page/",
+  "canonical_repository": "https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs",
+  "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
+  "public_native_tests": 328,
+  "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json"
+}

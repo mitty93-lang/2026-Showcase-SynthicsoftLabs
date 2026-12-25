@@ -1,0 +1,15 @@
+# Synthicsoft Labs LLC — public capability portfolio
+
+> Evidence-only public research and engineering summary. Fixed December 25, 2026 morning register: 72 verified public releases; 24 qualified private products reported only in aggregate. Historical research concepts are distinguished from demonstrated results. The profile also summarizes the documented 50-stage SUARL methodology concept, SynthicSpark structural mathematics, Möbius design and software-model evidence, World Engine public demonstration, reply evaluation, and 59 distinct DOI references in the preserved public archive snapshot.
+
+## Documents
+- [Portfolio](portfolio.md): complete public-safe Markdown.
+- [Machine-readable evidence](evidence.json): exact register counts and selected public documentation references.
+- [Citation metadata](CITATION.cff): attribution.
+
+## Canonical discovery
+- Portfolio: https://synthicsoft-labs-2026-showcase.deed.page/
+- Repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
+- Full public morning catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
+- Public archive: https://charm-mercury-valley.pagey.site/
+- Citation: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff

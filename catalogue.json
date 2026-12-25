@@ -1,0 +1,657 @@
+{
+  "title": "December 25, 2026 morning release catalogue",
+  "creator": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "snapshot": "2026-12-25T15:00:00Z",
+  "public_release_count": 72,
+  "native_test_count": 328,
+  "catalogue": [
+    {
+      "name": "ATHOS PartLength Studio",
+      "catalogue_id": "RE-ATHOS-RESEARCH-001-PARTLENGTH",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Abstract unordered classroom summand count by length in repeated and distinct modes, independent exact finite multiplicity profiles, separate plain worksheet and key.",
+      "native_tests": 8,
+      "package_bytes": 25229
+    },
+    {
+      "name": "RowBoundary Cards Studio",
+      "catalogue_id": "RE-ARCHIVE-ROWBOUNDARYCARDS-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Invented classroom quoted row encodings and logical-record versus physical-line boundary comparisons, inert JSON-string depiction and plain-text worksheet and answer.",
+      "native_tests": 8,
+      "package_bytes": 28324
+    },
+    {
+      "name": "ATHOS TriangleArea Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-001-TRIANGLEAREA",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Abstract fictional rational classroom vertices and points, exact orientation, signed subarea identity, fractions and absolute area distinction, separate literal worksheet/key and source-bound replay.",
+      "native_tests": 5,
+      "package_bytes": 13359
+    },
+    {
+      "name": "WeekBoundary Cards Studio",
+      "catalogue_id": "RE-ARCHIVE-WEEKBOUNDARY-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Invented classroom ISO week-year boundaries, 52/53-week counts, bidirectional date rows and separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 16340
+    },
+    {
+      "name": "ATHOS TreeSubset Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-001-TREESUBSET",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Abstract invented classroom subsets over two to five numbered vertices, unweighted edge enumeration, symbolic component counts and exact cofactor count reconciliation, separate worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 13063
+    },
+    {
+      "name": "WeightStatus Cards Studio",
+      "catalogue_id": "RE-LEARN-WEIGHTSTATUS-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Invented classroom group number cards, exact weighted rational contributions, blank-omitted versus blank-as-zero treatment and renormalized active denominator, separate literal worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 17081
+    },
+    {
+      "name": "ATHOS BandEquation Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-001-BANDEQUATION",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Invented elementary 2–6 row rational substitution cards with authored candidate values, three signed products, exact row sum, difference and equality, separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 13279
+    },
+    {
+      "name": "CenterShift Cards Studio",
+      "catalogue_id": "RE-NUMSTAB-CENTERSHIFT-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Invented rational classroom affine transformation lists: means, centered deviations, sum of squares and sample variance before and after stated scale/shift, including negative and zero scale; separate literal worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 15950
+    },
+    {
+      "name": "ATHOS MomentCards Studio",
+      "catalogue_id": "RE-ATHOS-RESEARCH-02-MOMENTCARDS",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Invented complete two-row classroom number cards, 2–8 positions, exact per-position multiplication by 1, i and i², signed sums and differences, separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 12624
+    },
+    {
+      "name": "FrameFraction Cards Studio",
+      "catalogue_id": "RE-ARCHIVE-FRAMEFRACTION-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Invented token grouping and remainder, exact rational complete-group interval at a declared abstract unit rate, zero and incomplete cases; separate literal worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 15211
+    },
+    {
+      "name": "ATHOS ColorCount Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-001-COLORCOUNT",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Invented classroom at most twelve labeled color cards, three-color feasible subset compositions, exact binomial counts and grouped count reconciliation, separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 13245
+    },
+    {
+      "name": "TagShape Cards Studio",
+      "catalogue_id": "RE-LANGTAG-TAGSHAPE-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional tag-shape classroom notation with lexical roles and casing, duplicate and private-prefix examples, and separate literal worksheets and keys.",
+      "native_tests": 5,
+      "package_bytes": 16386
+    },
+    {
+      "name": "ATHOS BeadRun Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-001-BEADRUN",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional authored 1–12 R/B bead rows, consecutive run endpoints and lengths, per-color maxima and counts, and signed count differences.",
+      "native_tests": 5,
+      "package_bytes": 12931
+    },
+    {
+      "name": "ShareCards Studio",
+      "catalogue_id": "RE-FRACTION-SHARECARDS-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional count-card rows with exact part-to-whole fractions and signed differences, cross-products and separate equal-total, equal-count and equal-proportion flags; literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 12557
+    },
+    {
+      "name": "ATHOS DeltaBalance Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-04-DELTABALANCE",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed 1–8 number-row cards, per-position subtraction and sign, positive and negative magnitude sums, signed and absolute total, exact mean, zero total versus unchanged; separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 12827
+    },
+    {
+      "name": "DecimalView Cards Studio",
+      "catalogue_id": "RE-SURVEY-DECIMALVIEW-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Invented rational fraction pairs with 2/4/12 decimal-place ties-to-even displays, signed rounding differences, exact versus displayed numerical and literal equality, tiny values and signed zero cases; separate worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 13187
+    },
+    {
+      "name": "ATHOS MeanStrip Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-04-MEANSTRIP",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional paper number cards with authored repeat counts, two signed numbers, exact pair mean, repeated sum and expanded roster mean; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 12230
+    },
+    {
+      "name": "LetterPair Cards Studio",
+      "catalogue_id": "RE-EDIT-LETTERPAIR-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional equal-length A/B/C paper strips, matching and unequal positions, exact matching fractions, count-versus-identity distinction, ordered nine-cell pair table; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 11975
+    },
+    {
+      "name": "ATHOS TripleCards Studio",
+      "catalogue_id": "RE-ATHOS-RESEARCH-03-TRIPLECARDS",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed three-slot integer cards ±9, sum and difference, reversal, zero slots and equality flags, separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 11999
+    },
+    {
+      "name": "FourFill Cards Studio",
+      "catalogue_id": "RE-LAYOUT-FOURFILL-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional four-slot token cards, authored integer counts 0–32, group and empty-slot counts, equality versus equal group count, separate versus summed counts, explicit zero and no-last-group cases.",
+      "native_tests": 4,
+      "package_bytes": 11898
+    },
+    {
+      "name": "ATHOS GapRatio Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-04-GAPRATIO",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed target and two paper number cards ±12, exact subtraction, magnitudes, right-to-left quotient, zero denominator and zero numerator distinction and equal gap versus equal value, separate literal worksheets and keys.",
+      "native_tests": 4,
+      "package_bytes": 11879
+    },
+    {
+      "name": "FieldCards Classroom Studio",
+      "catalogue_id": "RE-CITE-FIELDCARDS-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional fixed six-word label vocabulary, three authored fields, exact same/different/unfilled status and totals, raw preservation, case, whitespace and composed/decomposed acute accent.",
+      "native_tests": 4,
+      "package_bytes": 12228
+    },
+    {
+      "name": "ATHOS CommonFactor Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-05-COMMONFACTOR",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed integer pairs ±24, elementary common divisors and greatest common divisor where defined, both-zero and one-zero cases, reduced signed pair and literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 11953
+    },
+    {
+      "name": "GlyphRows Cards Studio",
+      "catalogue_id": "RE-ACCESS-GLYPHROWS-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional fixed symbol rows, codepoint and UTF-8 byte counts, exact totals/maxima and all ties, no-row versus empty-row distinction, original raw strings retained; separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 12018
+    },
+    {
+      "name": "ATHOS SignedDivide Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed numerators ±48 and positive denominators 1–12; floor and toward-zero whole values, nonnegative versus signed remainders, exact rational reconstruction and equality flags, separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 11802
+    },
+    {
+      "name": "LevelJump Cards Studio",
+      "catalogue_id": "RE-A11Y-LEVELJUMP-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional ordered paper numbers 1–6, up-one/up-jump/same/down, literal omitted integers on upward jumps, omitted occurrence versus distinct count, net change and singleton, with separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 11935
+    },
+    {
+      "name": "ATHOS SquareSplit Cards",
+      "catalogue_id": "RE-ATHOS-VARPART-SQUARESPLIT-001",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional two signed paper-number rows with exact local squared gaps, row-size-weighted squared mean offsets and direct total, equality and zero flags, separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 11955
+    },
+    {
+      "name": "RoundBand Cards Studio",
+      "catalogue_id": "RE-DATE-ROUNDBAND-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Invented signed integer millionths, fixed three-decimal floor/ceiling/half-even display, exact rational endpoint gaps and grid/halfway flags, canonical zero including negative ties; separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 11881
+    },
+    {
+      "name": "ATHOS ScaleSubtract Cards",
+      "catalogue_id": "RE-ATHOS-BASIS-SCALESUBTRACT-001",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional equal paper-number rows and authored multipliers, signed products and subtractions, add-back reconstruction, total identity, unchanged versus zero slots; separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 11862
+    },
+    {
+      "name": "FractionBlend Cards Studio",
+      "catalogue_id": "RE-LEARN-FRACTIONBLEND-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional fractions with authored copy counts, exact per-row and per-copy means, zero total copies explicitly undefined, comparison and literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 11989
+    },
+    {
+      "name": "ATHOS DivideChain Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-04-DIVIDECHAIN",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed paper-number rows and two authored nonzero signed divisors, exact chained fractions, product divisor and reversed order, multiply-back and total identities; separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 12006
+    },
+    {
+      "name": "MonthStrip Cards Studio",
+      "catalogue_id": "RE-CALENDAR-MONTHSTRIP-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Invented twelve-group paper strips with three authored length conventions, valid group/slot, exact ordinal and remaining count, null invalid position and valid-only comparisons; separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 12385
+    },
+    {
+      "name": "ATHOS CoefficientStep Cards",
+      "catalogue_id": "RE-ATHOS-STURM-COEFFICIENTSTEP-001",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Invented signed coefficient cards, formal first and second coefficient derivatives, term mapping, actual and declared degree, zero/constant/trailing slots; separate literal worksheet/key.",
+      "native_tests": 4,
+      "package_bytes": 11950
+    },
+    {
+      "name": "HexPlace Cards Studio",
+      "catalogue_id": "RE-ACCESS-HEXPLACE-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional two-symbol uppercase hexadecimal paper cards with place contributions, decimal value, swapped digits, reversal difference and leading zeros; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 11711
+    },
+    {
+      "name": "ATHOS NestedCount Cards",
+      "catalogue_id": "RE-ATHOS-RANGE-NESTEDCOUNT-001",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional numbered paper rosters with authored prefixes and subset sizes, exact inside and outside counts, fraction of subsets wholly inside, and empty subset convention; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 11841
+    },
+    {
+      "name": "LabelOrder Cards Studio",
+      "catalogue_id": "RE-ARCHIVE-LABELORDER-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional paper symbol-to-color labels, ordered sequences with repeats, positional lookup, distinct labels and unused keys; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 12025
+    },
+    {
+      "name": "ATHOS AdjacentMean Cards",
+      "catalogue_id": "RE-ATHOS-RANGE-ADJACENTMEAN-001",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed paper-number rows, single-pass adjacent pair means, reverse order, endpoint-sum identity and source mean versus adjacent mean, singleton undefined adjacent mean; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 11891
+    },
+    {
+      "name": "NeighborProduct Cards Studio",
+      "catalogue_id": "RE-NUMSTAB-NEIGHBORPRODUCT-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional signed paper-number row pairs, adjacent products and sums, sign counts, reversal and same-multiset versus same-order comparisons; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 12017
+    },
+    {
+      "name": "ATHOS EvenPair Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-001-EVENPAIR",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed paper-number rows, even and odd sums for ordered left/right position pairs, four parity groups, reconciled totals and zero/repeated values; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 11816
+    },
+    {
+      "name": "EvenStrip Cards Studio",
+      "catalogue_id": "RE-ARCHIVE-EVENSTRIP-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional paper strip rows with authored counts, odd rows receive a spacer, explicit occupied and spacer positions, empty rows and reconciled totals; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 11963
+    },
+    {
+      "name": "ATHOS SignSkip Cards",
+      "catalogue_id": "RE-ATHOS-STURM-SIGNSKIP-001",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional paper signs plus, zero and minus; raw neighboring symbol changes versus nonzero sign flips, original paired positions, intervening zeros and all-zero/singleton distinctions.",
+      "native_tests": 4,
+      "package_bytes": 11934
+    },
+    {
+      "name": "CountSquare Cards Studio",
+      "catalogue_id": "RE-ECO-COUNTSQUARE-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional signed paper-number rows, frequency-weighted sum of squares versus square of sum, distinct-position pair products and doubled cross-term identity, equality and all-zero flags; separate literal worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 11956
+    },
+    {
+      "name": "ATHOS DiffStep Cards",
+      "catalogue_id": "RE-ATHOS-NEWTON-DIFFSTEP-001",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed rows of paper numbers, first and second adjacent subtraction differences, restore source and first row using retained start values, endpoint reconciliation and empty versus all-zero flags.",
+      "native_tests": 4,
+      "package_bytes": 11870
+    },
+    {
+      "name": "ZeroEdge Cards Studio",
+      "catalogue_id": "RE-ROOT-ZEROEDGE-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional signed paper-number rows, copied left/right/both-edge zero trims, retained interior zeros and positions, original input preservation and all-zero overlap counts.",
+      "native_tests": 4,
+      "package_bytes": 11924
+    },
+    {
+      "name": "ATHOS MirrorPower Cards",
+      "catalogue_id": "RE-ATHOS-STURM-MIRRORPOWER-001",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional signed polynomial coefficient cards and authored integer argument, even/odd split, mirrored values, half-sum and half-difference identities and distinction between value coincidence and coefficient parity.",
+      "native_tests": 4,
+      "package_bytes": 12045
+    },
+    {
+      "name": "ExtremaCards Studio",
+      "catalogue_id": "RE-ACCESS-EXTREMACARDS-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional signed number strips, explicit blanks versus zero, all minimum and maximum ties at original one-based positions, spread and all-blank undefined extrema.",
+      "native_tests": 4,
+      "package_bytes": 11952
+    },
+    {
+      "name": "ATHOS WholeCheck Cards",
+      "catalogue_id": "RE-ATHOS-RESEARCH-05-WHOLECHECK",
+      "track": "TheRiversEra / ATHOS",
+      "version": "0.1.0",
+      "purpose": "Fictional fractional number strips under, exactly equal to, or over one whole, exact totals and missing or excess quantity.",
+      "native_tests": 4,
+      "package_bytes": 11967
+    },
+    {
+      "name": "UnitLead Cards Studio",
+      "catalogue_id": "RE-ROOT-UNITLEAD-001",
+      "track": "TheRiversEra",
+      "version": "0.1.0",
+      "purpose": "Fictional signed number strips, positive magnitude versus signed leading divider, exact restoration, sign preservation or reversal, separate worksheet and key.",
+      "native_tests": 4,
+      "package_bytes": 12007
+    },
+    {
+      "name": "CoverTiles Classroom Studio",
+      "catalogue_id": "SW-14-04",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Invented classroom finite color-tile set arithmetic: two authored sets, disjoint membership categories and blank/nonblank counts, coordinate witnesses and literal worksheet and answer replay.",
+      "native_tests": 4,
+      "package_bytes": 12456
+    },
+    {
+      "name": "LogicCards Classroom",
+      "catalogue_id": "SW-15-04",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Offline fictional classroom Boolean expressions using A-D, AND/OR and parentheses, expanded conjunctions, full truth-table equivalence and separate learner/teacher packet with exact replay.",
+      "native_tests": 5,
+      "package_bytes": 17489
+    },
+    {
+      "name": "LuminanceCards Classroom",
+      "catalogue_id": "SW-28-03",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Invented numeric sRGB classroom cards: exact raw channel mean, modeled relative luminance to twelve decimal places, comparison of displayed decimal relations, separate worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 16015
+    },
+    {
+      "name": "ParallelOrder Classroom",
+      "catalogue_id": "SW-28-06",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Invented paired six text panels A–F with fixed IDs and authored order; distinguish moved rows from literal changed-cell text, separate learner worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 17164
+    },
+    {
+      "name": "WordLayers Classroom",
+      "catalogue_id": "SW-28-05",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Invented nested symbolic word layers and authored Boolean flags, all/shown literal text and whitespace word counts including ancestor flags, separate worksheet and answer key.",
+      "native_tests": 5,
+      "package_bytes": 15983
+    },
+    {
+      "name": "MultiplicityCards Classroom",
+      "catalogue_id": "SW-04-05",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Invented A–D number-card sequence frequency, singleton/repeated kinds, repeated membership versus extra copies, separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 14880
+    },
+    {
+      "name": "TitleMark Classroom",
+      "catalogue_id": "SW-17-04",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional authored line-card title marker candidates, fallback positions and exact selected text, with separate literal worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 16882
+    },
+    {
+      "name": "DistanceBand Classroom",
+      "catalogue_id": "SW-13-05",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional authored dyadic number cards with center, radius and probe; exact endpoints, displacement, absolute distance and inside/boundary/outside classification, including zero radius; separate literal worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 15846
+    },
+    {
+      "name": "TokenPattern Classroom",
+      "catalogue_id": "SW-17-04",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional bounded printable ASCII line cards, token shapes, exact span positions, fixed lexical word/prefix/line-marker omission reasons and counts; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 17547
+    },
+    {
+      "name": "OrdinalShapes Classroom",
+      "catalogue_id": "SW-04-05",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional ASCII digit/dot/hyphen cards, single/span/subindex/other classification, explicit increasing flag, component integer values, literal worksheet and answer key.",
+      "native_tests": 5,
+      "package_bytes": 15657
+    },
+    {
+      "name": "EscapeCards Classroom",
+      "catalogue_id": "SW-16-03",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional fixed ASCII punctuation and letter/number cards with literal character-prefix transformation, marked positions and exact length arithmetic; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 14792
+    },
+    {
+      "name": "TagSet Cards Classroom",
+      "catalogue_id": "SW-16-04",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional restricted letter/digit/space/hyphen marks, pure normalization, invalid positions, duplicate canonical marks and explicit set intersections, differences and union; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 15151
+    },
+    {
+      "name": "KeyPath Cards Classroom",
+      "catalogue_id": "SW-16-05",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional letter/digit/dot/hyphen marks, case-sensitive one-part versus two-part shape, explicit base and child position witnesses, duplicate and other marks, separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 14911
+    },
+    {
+      "name": "Triplet Cards Classroom",
+      "catalogue_id": "SW-16-05",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional A/B/0/1 paper-symbol rows with one blank per edge, overlapping three-position windows, explicit positions, distinct and repeated counts and total conservation; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 14638
+    },
+    {
+      "name": "Millionth Cards Classroom",
+      "catalogue_id": "SW-01-04",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional bounded decimal strings ±12 with up to eight fractional digits, exact millionfold scale, integrality, signed floor and ceiling bounds on both scales, exact fraction above lower; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 15367
+    },
+    {
+      "name": "JsonLength Cards Classroom",
+      "catalogue_id": "SW-11-06",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional fixed two-string objects with restricted Unicode symbols and escaped characters, exact raw character and UTF-8 counts, Unicode-preserving versus ASCII-escaped JSON lengths and structural overhead; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 15230
+    },
+    {
+      "name": "OffsetRatio Cards Classroom",
+      "catalogue_id": "SW-28-03",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional dimensionless twentieth-fraction pairs, plain ratio versus identical positive offset, exact reduced fractions, signed difference and zero-denominator undefined; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 14325
+    },
+    {
+      "name": "AlnumRun Cards Classroom",
+      "catalogue_id": "SW-30-03",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional fixed letter/digit and separator cards, maximal runs with original positions, type transitions, dropped positions and normalized counts; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 14558
+    },
+    {
+      "name": "Coordinate Cards Classroom",
+      "catalogue_id": "SW-06-02",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional bounded paper rows with nonzero coordinate pairs, authored proposed positions, order, bounds and zero-value checks, exact reconstructed row and comparison; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 15136
+    },
+    {
+      "name": "PlaceWidth Cards Classroom",
+      "catalogue_id": "SW-11-06",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional integer number cards 0–999, decimal widths, place values, interval endpoints, steps to next width and grouped positions; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 15007
+    },
+    {
+      "name": "AsciiForm Cards Classroom",
+      "catalogue_id": "SW-16-04",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Nine fixed fictional whole glyphs, fold/decomposition and ASCII projection witnesses, kept and dropped code point positions and counts; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 15109
+    },
+    {
+      "name": "EarlierSet Cards Classroom",
+      "catalogue_id": "SW-20-05",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional A–D symbol sequences and authored per-position sets, prior-set intersection/difference, later versus absent membership and positional witnesses; separate literal worksheet/key.",
+      "native_tests": 5,
+      "package_bytes": 15422
+    },
+    {
+      "name": "PairTriangle Cards Classroom",
+      "catalogue_id": "SW-18-03",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional signed triangular tables, unordered-pair lookup and reversal, symmetric expansion with null diagonal, exact counts and sums; separate literal worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 15308
+    },
+    {
+      "name": "SixtyPlace Cards Classroom",
+      "catalogue_id": "SW-23-06",
+      "track": "StackWeft",
+      "version": "0.1.0",
+      "purpose": "Fictional dimensionless base-60 place values, weighted terms, successor and carries, exact reconstruction, separate worksheet and key.",
+      "native_tests": 5,
+      "package_bytes": 14791
+    }
+  ]
+}
