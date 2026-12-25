@@ -162,13 +162,13 @@ The conversation-practice work develops structured examples and evaluation mater
 
 ## Research publication and provenance
 
-### SynthicForce
+### SynthicForce — Enterprise workforce automation
 
-SynthicForce is a presentation and feedback workstream connected with Synthicsoft Labs' interaction and research software.
+SynthicForce is Synthicsoft Labs’ autonomous enterprise workforce platform: a coordinated fleet of AI workers for business functions and end-to-end company workflows. It brings assignments, departmental work, output preparation, review, and delivery into a common operating environment.
 
-**Why it matters:** It provides a way to bring the human-facing experience and evaluation work into the wider portfolio of research and software.
+**Why it matters:** The workforce approach supports a company’s ongoing operations by organizing work across specialized responsibilities. For example, a content team can receive assignments, create communications, and prepare material for release while the company retains visibility into the work.
 
-**Work and results:** The historical work inventory documents the SynthicForce family in connection with presentation, feedback, and publication records.
+**Work and results:** The December 17 SynthicForce engineering record includes a versioned workforce package, completed content-agent drafting workflows for social and newsletter material, a two-channel publication preview, and a verified live publication receipt. The enterprise workforce program is the wider product mission.
 
 ### Rivers Archive
 
@@ -304,4 +304,4 @@ CartonGrid is a documented document-planning and inventory workflow project.
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)
+- [Independent showcase mirror](https://laurel-charm-mint.pagey.site/)

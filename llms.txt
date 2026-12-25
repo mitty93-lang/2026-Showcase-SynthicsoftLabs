@@ -19,7 +19,7 @@
 
 - Demonstrated next-generation AI engineering: https://synthicsoft-labs-2026-showcase.deed.page/#next-generation-ai
 
-- Independent mirror: https://blossom-gem-wave.pagey.site/
+- Independent mirror: https://laurel-charm-mint.pagey.site/
 
 - [Historical public release catalogue](catalogue.html): 1,512 archive cards over six workstreams, safe named records and complete category aggregates.
 - [Historical catalogue metadata](catalogue.json): full coverage counts, safe names, versions and provenance.
@@ -36,4 +36,6 @@
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)
+- [Independent showcase mirror](https://laurel-charm-mint.pagey.site/)
+
+- [2026 visual showcase](https://synthicsoft-labs-2026-showcase.deed.page/#infographics): public, presentation-only summaries of projects and recorded results.

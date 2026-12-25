@@ -2,13 +2,13 @@
 
 [![Synthicsoft Labs official wordmark](brand-logo.png)](https://synthicsoftlabs.com/)
 
-**[Visit the branded 2026 Showcase](https://blossom-gem-wave.pagey.site/)**
+**[Visit the branded 2026 Showcase](https://laurel-charm-mint.pagey.site/)**
 
 ## Official Synthicsoft Labs destinations
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)
+- [Independent showcase mirror](https://laurel-charm-mint.pagey.site/)
 
 @SynthicsoftLabs 2026 Showcase - AI / ML / Reasoning / Context / Memory / RSI/ AGI / Etc
 
@@ -21,7 +21,51 @@
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**  
 2026 portfolio edition · December 25, 2026. Research, engineering and historical release record.
 
+
+## Visual showcase
+
+### SynthicForce enterprise workforce
+
+![SynthicForce enterprise workforce](infographic-synthicforce.svg)
+
+Company-wide workforce automation, with documented content and publication results.
+
+### Intelligence research portfolio
+
+![Six capability areas across the named Synthicsoft Labs projects.](infographic-intelligence.svg)
+
+Six capability areas across the named Synthicsoft Labs projects.
+
+### From research to release
+
+![SUARL, the company’s documented research and engineering lifecycle.](infographic-suar-l.svg)
+
+SUARL, the company’s documented research and engineering lifecycle.
+
+### Mathematical structure
+
+![The regular 600-cell geometry associated with SynthicSpark’s mathematical work.](infographic-geometry.svg)
+
+The regular 600-cell geometry associated with SynthicSpark’s mathematical work.
+
+### Portfolio at a glance
+
+![Published archive, bibliography and individual showcase profiles.](infographic-portfolio.svg)
+
+Published archive, bibliography and individual showcase profiles.
+
+### Mathematical storage research
+
+![Reach results from the documented Möbius Edge Storage software-model study.](infographic-mobius.svg)
+
+Reach results from the documented Möbius Edge Storage software-model study.
+
 ## 2026 Showcase — Engineering capabilities for next-generation AI
+
+**SynthicForce — Enterprise workforce automation.** SynthicForce is Synthicsoft Labs’ autonomous enterprise workforce platform: a coordinated fleet of AI workers for business functions and end-to-end company workflows. It brings assignments, departmental work, output preparation, review, and delivery into a common operating environment. The December 17 SynthicForce engineering record includes a versioned workforce package, completed content-agent drafting workflows for social and newsletter material, a two-channel publication preview, and a verified live publication receipt. The enterprise workforce program is the wider product mission.
+
+[Explore SynthicForce](PROJECTS.md#synthicforce--enterprise-workforce-automation)
+
 
 Synthicsoft Labs brings an extensive body of work together around the central engineering challenges of advanced AI: reasoning, persistent context, memory, coordinated work, evaluation, interoperability, continuous improvement, and reliable delivery. The 2026 showcase presents the frameworks, software, research outcomes and demonstrations that make up that program.
 
@@ -31,7 +75,7 @@ Synthicsoft Labs brings an extensive body of work together around the central en
 - **Coordination and sustained engineering** — Long Table · ALETHEIA · MACHINA: Research into organizing work across multiple objectives, preserving interaction context and documenting coordination across research and engineering families.
 - **Continuous evaluation and correction** — PhallusCounter · Conversation Practice: A structured response-quality taxonomy grew to 197 categories. The offline outcome scoreboard and synthetic conversation practice tools produce inspectable performance records.
 - **Structured data and research workflows** — StackWeft · ContextParcel · PaperIndex · LessonWeave: Local software products for arranging information, bibliographic organization, classroom exercises, document construction and reproducible exports.
-- **Research publication and provenance** — SynthicForce · Rivers Archive · GrantReceipt: Authorship, bibliographic records, versioned documentation, dated research preservation and durable publication are organized as a maintained public research record.
+- **Research publication and provenance** — Rivers Archive · GrantReceipt: Authorship, bibliographic records, versioned documentation, dated research preservation and durable publication are organized as a maintained public research record.
 - **Interactive AI and original digital experiences** — Synthicsoft World Engine · ARKFALL · BranchLedger: Original interactive browser worlds, game-world, environmental presentation, exploration, narrative progression and media personalization research.
 - **Accessibility and human interaction** — SwitchDraft · ArchiveCard · OutlineCraft: Practical local tools for two-switch text editing, readable archive copies, structured headings and accessible document presentation.
 - **Mathematical storage research** — Möbius Edge Storage · Rev A · Rev B: Original design studies extend a twisted-edge mathematical reader model; the software replay records 48 reachable sites versus 24 in the control.
@@ -241,7 +285,7 @@ Synthicsoft Labs' research and development program addresses continuity, context
 ## Official showcase and discovery locations
 
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
-- Independent website mirror: https://blossom-gem-wave.pagey.site/
+- Independent website mirror: https://laurel-charm-mint.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml

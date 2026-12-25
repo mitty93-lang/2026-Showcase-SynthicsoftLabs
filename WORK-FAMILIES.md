@@ -2,6 +2,7 @@
 **Adam Joseph Rivers, CEO & Founder.** Research and engineering across the documented history of Synthicsoft Labs.
 
 ## Research and development families
+- **SynthicForce enterprise workforce automation.** SynthicForce is Synthicsoft Labs’ autonomous enterprise workforce platform: a coordinated fleet of AI workers for business functions and end-to-end company workflows. It brings assignments, departmental work, output preparation, review, and delivery into a common operating environment. The December 17 SynthicForce engineering record includes a versioned workforce package, completed content-agent drafting workflows for social and newsletter material, a two-channel publication preview, and a verified live publication receipt. The enterprise workforce program is the wider product mission.
 - **Synthic Spark and mathematical geometry.** Original mathematical field and geometry model, mathematical constants, 600-cell structure, membrane equations, and visual explanations. Mathematical model documentation, visualization, and computational studies.
 - **Long Table and synthesis.** Classification, organization, topology and mathematical continuity across complex research collections. Design and explanatory documents.
 - **Software architecture research.** Distributed and modular software design, architectural interfaces, extensibility, program continuity and documentation (historical HydraNet/AbzuNet, RIVERS/KAIROS/ATHOS and MACHINA/ALETHEIA families). Conceptual architecture and provenance; no private implementation or operational capability claims.
@@ -13,7 +14,7 @@
 - **Game and interactive worlds.** ARKFALL/BranchLedger and the Synthicsoft World Engine: example branching game progression, original worlds and environmental presentation, interactive software artifacts. Gameplay demonstrations rather than real-world operations.
 - **Creative and personalization software.** Artist-owned sound and visual media workflow research; user-created content and personal projects remain private unless specifically released. No private media, source or recording URLs.
 - **Document planning and production.** Historical CartonGrid and related editorial/production-planning software, with public showcase restricted to abstract document and inventory workflow descriptions.
-- **Scholarly publication and provenance.** SynthicForce presentation/feedback, versioned scholarly publishing records, GrantReceipt provenance-review family, documentation and archival care. These records document the creation and handling of work; they do not establish allegations, third-party copying or legal conclusions.
+- **Scholarly publication and provenance.** Versioned scholarly publishing records, GrantReceipt provenance-review family, documentation and archival care. These records document the creation and handling of work; they do not establish allegations, third-party copying or legal conclusions.
 - **Historical archive and release engineering.** Date-stamped public records, checksum-based archival evidence, release listings, exact downloads and restore documentation. Historical inventories distinguish released, tested, documented and private staged work instead of conflating them.
 
 ## Selected public examples — exact version documentation read back from the repository
@@ -31,4 +32,4 @@ A historical December 19 work directory records 37 public links and 59 DOI editi
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)
+- [Independent showcase mirror](https://laurel-charm-mint.pagey.site/)

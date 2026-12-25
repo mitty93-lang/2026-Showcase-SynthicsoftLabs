@@ -52,7 +52,7 @@
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "334fa2c2cb4c96f7fed0ba8ecaa41c6a870ecfaaad3de7874d2d4fc915f44719",
+  "portfolio_sha256": "e820ceb88764e2becac74c197acbeeb7e33c6387d6651951beb90b015b2cdd67",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,
@@ -109,7 +109,7 @@
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
   "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
-  "independent_mirror": "https://blossom-gem-wave.pagey.site/",
+  "independent_mirror": "https://laurel-charm-mint.pagey.site/",
   "historical_release_catalogue": {
     "archive_cards": 1512,
     "workstreams": 6,
@@ -183,7 +183,7 @@
     },
     {
       "title": "Research publication and provenance",
-      "programs": "SynthicForce · Rivers Archive · GrantReceipt",
+      "programs": "Rivers Archive · GrantReceipt",
       "summary": "Authorship, bibliographic records, versioned documentation, dated research preservation and durable publication are organized as a maintained public research record.",
       "status": "Public archive and publication records"
     },
@@ -238,5 +238,41 @@
       "navy": "#2c344c",
       "slate": "#405f83"
     }
+  },
+  "public_infographics": [
+    {
+      "file": "infographic-intelligence.svg",
+      "title": "Intelligence research portfolio",
+      "description": "Six capability areas across the named Synthicsoft Labs projects."
+    },
+    {
+      "file": "infographic-suar-l.svg",
+      "title": "From research to release",
+      "description": "SUARL, the company’s documented research and engineering lifecycle."
+    },
+    {
+      "file": "infographic-geometry.svg",
+      "title": "Mathematical structure",
+      "description": "The regular 600-cell geometry associated with SynthicSpark’s mathematical work."
+    },
+    {
+      "file": "infographic-portfolio.svg",
+      "title": "Portfolio at a glance",
+      "description": "Published archive, bibliography and individual showcase profiles."
+    },
+    {
+      "file": "infographic-mobius.svg",
+      "title": "Mathematical storage research",
+      "description": "Reach results from the documented Möbius Edge Storage software-model study."
+    },
+    {
+      "file": "infographic-synthicforce.svg",
+      "title": "SynthicForce enterprise workforce",
+      "description": "Company-wide workforce automation and documented content and publication workflows."
+    }
+  ],
+  "SynthicForce": {
+    "purpose": "SynthicForce is Synthicsoft Labs’ autonomous enterprise workforce platform: a coordinated fleet of AI workers for business functions and end-to-end company workflows. It brings assignments, departmental work, output preparation, review, and delivery into a common operating environment.",
+    "documented_work": "The December 17 SynthicForce engineering record includes a versioned workforce package, completed content-agent drafting workflows for social and newsletter material, a two-channel publication preview, and a verified live publication receipt. The enterprise workforce program is the wider product mission."
   }
 }

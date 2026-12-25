@@ -149,10 +149,10 @@
     },
     {
       "name": "SynthicForce",
-      "category": "Research publication and provenance",
-      "what": "SynthicForce is a presentation and feedback workstream connected with Synthicsoft Labs' interaction and research software.",
-      "relevance": "It provides a way to bring the human-facing experience and evaluation work into the wider portfolio of research and software.",
-      "work": "The historical work inventory documents the SynthicForce family in connection with presentation, feedback, and publication records.",
+      "category": "Enterprise workforce automation",
+      "what": "SynthicForce is Synthicsoft Labs’ autonomous enterprise workforce platform: a coordinated fleet of AI workers for business functions and end-to-end company workflows. It brings assignments, departmental work, output preparation, review, and delivery into a common operating environment.",
+      "relevance": "The workforce approach supports a company’s ongoing operations by organizing work across specialized responsibilities. For example, a content team can receive assignments, create communications, and prepare material for release while the company retains visibility into the work.",
+      "work": "The December 17 SynthicForce engineering record includes a versioned workforce package, completed content-agent drafting workflows for social and newsletter material, a two-channel publication preview, and a verified live publication receipt. The enterprise workforce program is the wider product mission.",
       "id": "synthicforce"
     },
     {

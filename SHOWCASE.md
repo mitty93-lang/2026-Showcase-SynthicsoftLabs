@@ -11,6 +11,13 @@ Synthicsoft Labs brings an extensive body of work together around the central en
 
 ## 2026 capabilities and achievements
 
+### SynthicForce — Enterprise workforce automation
+
+SynthicForce is Synthicsoft Labs’ autonomous enterprise workforce platform: a coordinated fleet of AI workers for business functions and end-to-end company workflows. It brings assignments, departmental work, output preparation, review, and delivery into a common operating environment.
+
+The December 17 SynthicForce engineering record includes a versioned workforce package, completed content-agent drafting workflows for social and newsletter material, a two-channel publication preview, and a verified live publication receipt. The enterprise workforce program is the wider product mission.
+
+
 ### Continuity, context and memory
 **KAIROS · RIVERS · Cathedral**
 
@@ -54,7 +61,7 @@ Local software products for arranging information, bibliographic organization, c
 *Versioned software releases.*
 
 ### Research publication and provenance
-**SynthicForce · Rivers Archive · GrantReceipt**
+**Rivers Archive · GrantReceipt**
 
 Authorship, bibliographic records, versioned documentation, dated research preservation and durable publication are organized as a maintained public research record.
 
@@ -106,4 +113,4 @@ Explore the research family map, public demonstrations, release register and sea
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://blossom-gem-wave.pagey.site/)
+- [Independent showcase mirror](https://laurel-charm-mint.pagey.site/)
