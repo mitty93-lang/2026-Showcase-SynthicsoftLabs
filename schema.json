@@ -9,13 +9,23 @@
       "founder": {
         "@type": "Person",
         "name": "Adam Joseph Rivers",
-        "url": "https://www.linkedin.com/in/adamriverssynthicceo"
+        "url": "https://www.linkedin.com/in/adamriverssynthicceo/",
+        "sameAs": [
+          "https://www.linkedin.com/in/adamriverssynthicceo/"
+        ],
+        "jobTitle": "CEO & Founder"
       },
       "sameAs": [
+        "https://github.com/SynthicsoftLabs",
         "https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs",
-        "https://www.linkedin.com/company/synthicsoft-labs",
-        "https://github.com/SynthicsoftLabs"
-      ]
+        "https://synthicsoft-labs-2026-showcase.deed.page/",
+        "https://linen-mink-charm.pagey.site/"
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://synthicsoftlabs.com/wp-content/uploads/go-x/u/83df85cc-1ba5-4c89-a128-376bd57c7590/image.png",
+        "caption": "Official Synthicsoft Labs logo"
+      }
     },
     {
       "@type": "CollectionPage",
@@ -399,7 +409,7 @@
       },
       "sameAs": [
         "https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs",
-        "https://walnut-kingfisher-almond.pagey.site/"
+        "https://linen-mink-charm.pagey.site/"
       ],
       "hasPart": [
         {

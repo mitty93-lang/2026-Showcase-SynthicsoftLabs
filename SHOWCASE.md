@@ -101,3 +101,9 @@ Explore the research family map, public demonstrations, release register and sea
 - [Research and development families](WORK-FAMILIES.md)
 - [Historical catalogue](HISTORICAL-CATALOGUE.md)
 - [Public showcase](https://synthicsoft-labs-2026-showcase.deed.page/)
+
+## Official Synthicsoft Labs destinations
+
+[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
+
+- [Independent showcase mirror](https://linen-mink-charm.pagey.site/)

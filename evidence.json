@@ -52,7 +52,7 @@
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "0bb25d60fbbf1fd63c05263b5772129538a1238d998783e5bb0cf8cf3de3ba76",
+  "portfolio_sha256": "df820d6eeb97023ef1f8c2d8a7130bf6c7dc2c4d2ab1db60ca164304939296bc",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,
@@ -109,7 +109,7 @@
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
   "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
-  "independent_mirror": "https://walnut-kingfisher-almond.pagey.site/",
+  "independent_mirror": "https://linen-mink-charm.pagey.site/",
   "historical_release_catalogue": {
     "archive_cards": 1512,
     "workstreams": 6,
@@ -222,5 +222,21 @@
     "count": 34,
     "url": "https://synthicsoft-labs-2026-showcase.deed.page/projects.html",
     "data": "https://synthicsoft-labs-2026-showcase.deed.page/projects.json"
+  },
+  "official_identity": {
+    "website": "https://synthicsoftlabs.com/",
+    "github_organization": "https://github.com/SynthicsoftLabs",
+    "founder_linkedin": "https://www.linkedin.com/in/adamriverssynthicceo/",
+    "founder": "Adam Joseph Rivers",
+    "company": "Synthicsoft Labs LLC",
+    "wordmark_source": "https://www.synthicsoftlabs.com/wp-content/uploads/go-x/u/261dd513-e6f2-4aec-92bc-5b2253dc3f06/image.png",
+    "social_logo_source": "https://synthicsoftlabs.com/wp-content/uploads/go-x/u/83df85cc-1ba5-4c89-a128-376bd57c7590/image.png",
+    "palette": {
+      "background": "#090a0a",
+      "text": "#e4f0ed",
+      "primary": "#22a6a4",
+      "navy": "#2c344c",
+      "slate": "#405f83"
+    }
   }
 }

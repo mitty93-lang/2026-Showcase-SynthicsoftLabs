@@ -1,4 +1,15 @@
 # 2026-Showcase-SynthicsoftLabs
+
+[![Synthicsoft Labs official wordmark](brand-logo.png)](https://synthicsoftlabs.com/)
+
+**[Visit the branded 2026 Showcase](https://linen-mink-charm.pagey.site/)**
+
+## Official Synthicsoft Labs destinations
+
+[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
+
+- [Independent showcase mirror](https://linen-mink-charm.pagey.site/)
+
 @SynthicsoftLabs 2026 Showcase - AI / ML / Reasoning / Context / Memory / RSI/ AGI / Etc
 
 # SYNTHICSOFT LABS LLC
@@ -230,7 +241,7 @@ Synthicsoft Labs' research and development program addresses continuity, context
 ## Official showcase and discovery locations
 
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
-- Independent website mirror: https://walnut-kingfisher-almond.pagey.site/
+- Independent website mirror: https://linen-mink-charm.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml

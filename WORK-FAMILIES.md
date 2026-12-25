@@ -26,3 +26,9 @@
 
 ## Historical inventory and release coverage
 A historical December 19 work directory records 37 public links and 59 DOI edition entries. Its companion side-chat inventory classifies 15 original work families. The current release index readbacks contain 629 TheRiversEra rows and 327 StackWeft rows; these count versioned records, not unique projects, qualified discoveries, or all historical work. Exact product documentation above was read directly. Other historical families are described at the appropriate design/documentation evidence level. No private sources are linked.
+
+## Official Synthicsoft Labs destinations
+
+[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
+
+- [Independent showcase mirror](https://linen-mink-charm.pagey.site/)

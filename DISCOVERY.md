@@ -4,7 +4,7 @@
 ## Official showcase and discovery locations
 
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
-- Independent website mirror: https://walnut-kingfisher-almond.pagey.site/
+- Independent website mirror: https://linen-mink-charm.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml
@@ -22,3 +22,9 @@ The canonical website provides indexable HTML, a sitemap, robots.txt, canonical 
 
 - [Individual project profiles](https://synthicsoft-labs-2026-showcase.deed.page/projects.html)
 - [Machine-readable project profiles](https://synthicsoft-labs-2026-showcase.deed.page/projects.json)
+
+## Official Synthicsoft Labs destinations
+
+[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
+
+- [Independent showcase mirror](https://linen-mink-charm.pagey.site/)
