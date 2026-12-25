@@ -1,5 +1,12 @@
 # Synthicsoft Labs LLC | 2026 Showcase: engineering capabilities for next-generation AI
 
+## The frontier AI engineering challenge. The Synthicsoft Labs 2026 portfolio.
+
+The engineering goals driving next-generation AI include persistent intelligence, reasoning, context and memory, coordinated autonomy, continuous improvement, enterprise workforce automation, and reliable delivery. Synthicsoft Labs has developed original frameworks, software, mathematical systems, and research results across these objectives.
+
+KAIROS and RIVERS address continuity and reasoning; ATHOS, the Rivers Metric and SynthicSpark advance mathematical intelligence; SUARL connects research with sustained engineering and release; SynthicForce brings AI workforce coordination to enterprise workflows; StackWeft and The Rivers Era turn research into usable software. The 2026 Showcase presents the company’s work, accomplishments and demonstrations under one roof.
+
+
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
 
 A year of original AI research, mathematical systems, continuous product engineering and interactive software, led by Adam Joseph Rivers.
@@ -113,4 +120,4 @@ Explore the research family map, public demonstrations, release register and sea
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://laurel-charm-mint.pagey.site/)
+- [Independent showcase mirror](https://pigeon-lemon-moss.pagey.site/)

@@ -1,14 +1,21 @@
 # 2026-Showcase-SynthicsoftLabs
 
+## The frontier AI engineering challenge. The Synthicsoft Labs 2026 portfolio.
+
+The engineering goals driving next-generation AI include persistent intelligence, reasoning, context and memory, coordinated autonomy, continuous improvement, enterprise workforce automation, and reliable delivery. Synthicsoft Labs has developed original frameworks, software, mathematical systems, and research results across these objectives.
+
+KAIROS and RIVERS address continuity and reasoning; ATHOS, the Rivers Metric and SynthicSpark advance mathematical intelligence; SUARL connects research with sustained engineering and release; SynthicForce brings AI workforce coordination to enterprise workflows; StackWeft and The Rivers Era turn research into usable software. The 2026 Showcase presents the company’s work, accomplishments and demonstrations under one roof.
+
+
 [![Synthicsoft Labs official wordmark](brand-logo.png)](https://synthicsoftlabs.com/)
 
-**[Visit the branded 2026 Showcase](https://laurel-charm-mint.pagey.site/)**
+**[Visit the branded 2026 Showcase](https://pigeon-lemon-moss.pagey.site/)**
 
 ## Official Synthicsoft Labs destinations
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://laurel-charm-mint.pagey.site/)
+- [Independent showcase mirror](https://pigeon-lemon-moss.pagey.site/)
 
 @SynthicsoftLabs 2026 Showcase - AI / ML / Reasoning / Context / Memory / RSI/ AGI / Etc
 
@@ -86,7 +93,9 @@ Synthicsoft Labs brings an extensive body of work together around the central en
 
 ## Whole-body research and engineering portfolio
 
-**1,512 archived public release records · 59 DOI edition references · 15 historical work families.**
+**Archive edition, December 25, 2026: 1,512 public release records · 59 DOI edition references · 15 historical work families.**
+
+[Current public archive counts](portfolio-stats.json) are maintained as new verified releases are archived.
 
 The Synthicsoft Labs portfolio spans AI architecture, reasoning, context, memory, continuity, mathematical research, software engineering, accessibility, creative applications, interactive worlds, research publishing and archival preservation. The historical work-directory inventories and complete preserved archive extend across the research program, while the December 25 morning register is a recent reporting interval.
 
@@ -285,7 +294,7 @@ Synthicsoft Labs' research and development program addresses continuity, context
 ## Official showcase and discovery locations
 
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
-- Independent website mirror: https://laurel-charm-mint.pagey.site/
+- Independent website mirror: https://pigeon-lemon-moss.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml

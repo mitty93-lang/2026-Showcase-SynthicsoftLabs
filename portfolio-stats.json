@@ -1,0 +1,10 @@
+{
+  "schema": "synthicsoftlabs.showcase.archive-stats.v1",
+  "as_of": "2026-12-25T15:14:00Z",
+  "archive_records": 1512,
+  "doi_references": 59,
+  "project_profiles": 34,
+  "historical_work_families": 15,
+  "archive_url": "https://charm-mercury-valley.pagey.site/",
+  "description": "Current preserved public archive edition. Record counts change as verified releases are added."
+}

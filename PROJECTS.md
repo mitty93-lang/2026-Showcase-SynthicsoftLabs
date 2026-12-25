@@ -304,4 +304,4 @@ CartonGrid is a documented document-planning and inventory workflow project.
 
 [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
 
-- [Independent showcase mirror](https://laurel-charm-mint.pagey.site/)
+- [Independent showcase mirror](https://pigeon-lemon-moss.pagey.site/)

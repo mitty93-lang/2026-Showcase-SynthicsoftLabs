@@ -52,7 +52,7 @@
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "e820ceb88764e2becac74c197acbeeb7e33c6387d6651951beb90b015b2cdd67",
+  "portfolio_sha256": "0706b958e110ccf6c5db9f25ae93a1172b492c1e60aabc47a6bcf663d9a407eb",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,
@@ -109,7 +109,7 @@
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
   "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
-  "independent_mirror": "https://laurel-charm-mint.pagey.site/",
+  "independent_mirror": "https://pigeon-lemon-moss.pagey.site/",
   "historical_release_catalogue": {
     "archive_cards": 1512,
     "workstreams": 6,
@@ -274,5 +274,11 @@
   "SynthicForce": {
     "purpose": "SynthicForce is Synthicsoft Labs’ autonomous enterprise workforce platform: a coordinated fleet of AI workers for business functions and end-to-end company workflows. It brings assignments, departmental work, output preparation, review, and delivery into a common operating environment.",
     "documented_work": "The December 17 SynthicForce engineering record includes a versioned workforce package, completed content-agent drafting workflows for social and newsletter material, a two-channel publication preview, and a verified live publication receipt. The enterprise workforce program is the wider product mission."
-  }
+  },
+  "showcase_positioning": {
+    "headline": "The frontier AI engineering challenge. The Synthicsoft Labs 2026 portfolio.",
+    "objective": "The engineering goals driving next-generation AI include persistent intelligence, reasoning, context and memory, coordinated autonomy, continuous improvement, enterprise workforce automation, and reliable delivery. Synthicsoft Labs has developed original frameworks, software, mathematical systems, and research results across these objectives.",
+    "portfolio_summary": "KAIROS and RIVERS address continuity and reasoning; ATHOS, the Rivers Metric and SynthicSpark advance mathematical intelligence; SUARL connects research with sustained engineering and release; SynthicForce brings AI workforce coordination to enterprise workflows; StackWeft and The Rivers Era turn research into usable software. The 2026 Showcase presents the company’s work, accomplishments and demonstrations under one roof."
+  },
+  "current_archive_stats": "https://raw.githubusercontent.com/mitty93-lang/2026-Showcase-SynthicsoftLabs/main/portfolio-stats.json"
 }
