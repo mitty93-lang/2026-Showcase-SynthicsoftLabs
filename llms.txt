@@ -13,3 +13,5 @@
 - Full public morning catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Citation: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff
+
+- Demonstrated next-generation AI engineering: https://synthicsoft-labs-2026-showcase.deed.page/#next-generation-ai

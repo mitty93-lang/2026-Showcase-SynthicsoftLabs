@@ -182,3 +182,12 @@ Individual cited release pages support the stated capabilities. Bibliographic ci
 
 
 [Public machine-readable catalogue](catalogue.json) · [Evidence summary](evidence.json) · [AI discovery index](llms.txt) · [Citation metadata](CITATION.cff)
+
+
+## Demonstrated engineering for next-generation AI
+
+Synthicsoft Labs' research and development program addresses continuity, context, memory, reasoning, coordinated execution, systematic evaluation, mathematical research, and continuous product engineering. The December 25 morning release register records 72 verified public software releases and 24 independently qualified private products, with 328 public and 127 private native tests. The public portfolio demonstrates repeatable delivery through research, development, qualification, publication and archive verification.
+
+**Verified achievements in this portfolio:** versioned original software products; a 50-stage documented SUARL lifecycle; independently checked mathematical and structured-data outcomes; persistent release and research records; verified public distribution; systematized response-quality evaluation; mathematically modeled original research; and documented interactive software demonstrations.
+
+**Engineering program:** RIVERS integrates continuity and reasoning objectives; KAIROS research addresses persistent context; Long Table preserves coordinated research records; ATHOS advances formal mathematical work; SUARL connects discovery, implementation, qualification, delivery and recovery. These are the architectural and engineering capabilities presented in this showcase.
