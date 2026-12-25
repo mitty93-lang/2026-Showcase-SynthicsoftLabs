@@ -4,7 +4,7 @@
 ## Official showcase and discovery locations
 
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
-- Independent website mirror: https://tulip-rush-rock.pagey.site/
+- Independent website mirror: https://walnut-kingfisher-almond.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml
@@ -19,3 +19,6 @@ The canonical website provides indexable HTML, a sitemap, robots.txt, canonical 
 - Historical catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html
 - Machine-readable history: https://synthicsoft-labs-2026-showcase.deed.page/history.json
 - Research families: https://synthicsoft-labs-2026-showcase.deed.page/work-families.md
+
+- [Individual project profiles](https://synthicsoft-labs-2026-showcase.deed.page/projects.html)
+- [Machine-readable project profiles](https://synthicsoft-labs-2026-showcase.deed.page/projects.json)

@@ -28,7 +28,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-001-TRIANGLEAREA",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Abstract fictional rational classroom vertices and points, exact orientation, signed subarea identity, fractions and absolute area distinction, separate literal worksheet/key and source-bound replay.",
+      "purpose": "Abstract example rational classroom vertices and points, exact orientation, signed subarea identity, fractions and absolute area distinction, separate literal worksheet/key and source-bound replay.",
       "native_tests": 5,
       "package_bytes": 13359
     },
@@ -109,7 +109,7 @@
       "catalogue_id": "RE-LANGTAG-TAGSHAPE-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional tag-shape classroom notation with lexical roles and casing, duplicate and private-prefix examples, and separate literal worksheets and keys.",
+      "purpose": "example tag-shape classroom notation with lexical roles and casing, duplicate and private-prefix examples, and separate literal worksheets and keys.",
       "native_tests": 5,
       "package_bytes": 16386
     },
@@ -118,7 +118,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-001-BEADRUN",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional authored 1–12 R/B bead rows, consecutive run endpoints and lengths, per-color maxima and counts, and signed count differences.",
+      "purpose": "example authored 1–12 R/B bead rows, consecutive run endpoints and lengths, per-color maxima and counts, and signed count differences.",
       "native_tests": 5,
       "package_bytes": 12931
     },
@@ -127,7 +127,7 @@
       "catalogue_id": "RE-FRACTION-SHARECARDS-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional count-card rows with exact part-to-whole fractions and signed differences, cross-products and separate equal-total, equal-count and equal-proportion flags; literal worksheet/key.",
+      "purpose": "example count-card rows with exact part-to-whole fractions and signed differences, cross-products and separate equal-total, equal-count and equal-proportion flags; literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 12557
     },
@@ -136,7 +136,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-04-DELTABALANCE",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed 1–8 number-row cards, per-position subtraction and sign, positive and negative magnitude sums, signed and absolute total, exact mean, zero total versus unchanged; separate literal worksheet/key.",
+      "purpose": "example signed 1–8 number-row cards, per-position subtraction and sign, positive and negative magnitude sums, signed and absolute total, exact mean, zero total versus unchanged; separate literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 12827
     },
@@ -154,7 +154,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-04-MEANSTRIP",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional paper number cards with authored repeat counts, two signed numbers, exact pair mean, repeated sum and expanded roster mean; separate literal worksheet and key.",
+      "purpose": "example paper number cards with authored repeat counts, two signed numbers, exact pair mean, repeated sum and expanded roster mean; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 12230
     },
@@ -163,7 +163,7 @@
       "catalogue_id": "RE-EDIT-LETTERPAIR-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional equal-length A/B/C paper strips, matching and unequal positions, exact matching fractions, count-versus-identity distinction, ordered nine-cell pair table; separate literal worksheet and key.",
+      "purpose": "example equal-length A/B/C paper strips, matching and unequal positions, exact matching fractions, count-versus-identity distinction, ordered nine-cell pair table; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 11975
     },
@@ -172,7 +172,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-03-TRIPLECARDS",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed three-slot integer cards ±9, sum and difference, reversal, zero slots and equality flags, separate literal worksheet and key.",
+      "purpose": "example signed three-slot integer cards ±9, sum and difference, reversal, zero slots and equality flags, separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 11999
     },
@@ -181,7 +181,7 @@
       "catalogue_id": "RE-LAYOUT-FOURFILL-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional four-slot token cards, authored integer counts 0–32, group and empty-slot counts, equality versus equal group count, separate versus summed counts, explicit zero and no-last-group cases.",
+      "purpose": "example four-slot token cards, authored integer counts 0–32, group and empty-slot counts, equality versus equal group count, separate versus summed counts, explicit zero and no-last-group cases.",
       "native_tests": 4,
       "package_bytes": 11898
     },
@@ -190,7 +190,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-04-GAPRATIO",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed target and two paper number cards ±12, exact subtraction, magnitudes, right-to-left quotient, zero denominator and zero numerator distinction and equal gap versus equal value, separate literal worksheets and keys.",
+      "purpose": "example signed target and two paper number cards ±12, exact subtraction, magnitudes, right-to-left quotient, zero denominator and zero numerator distinction and equal gap versus equal value, separate literal worksheets and keys.",
       "native_tests": 4,
       "package_bytes": 11879
     },
@@ -199,7 +199,7 @@
       "catalogue_id": "RE-CITE-FIELDCARDS-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional fixed six-word label vocabulary, three authored fields, exact same/different/unfilled status and totals, raw preservation, case, whitespace and composed/decomposed acute accent.",
+      "purpose": "example fixed six-word label vocabulary, three authored fields, exact same/different/unfilled status and totals, raw preservation, case, whitespace and composed/decomposed acute accent.",
       "native_tests": 4,
       "package_bytes": 12228
     },
@@ -208,7 +208,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-05-COMMONFACTOR",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed integer pairs ±24, elementary common divisors and greatest common divisor where defined, both-zero and one-zero cases, reduced signed pair and literal worksheet/key.",
+      "purpose": "example signed integer pairs ±24, elementary common divisors and greatest common divisor where defined, both-zero and one-zero cases, reduced signed pair and literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 11953
     },
@@ -217,7 +217,7 @@
       "catalogue_id": "RE-ACCESS-GLYPHROWS-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional fixed symbol rows, codepoint and UTF-8 byte counts, exact totals/maxima and all ties, no-row versus empty-row distinction, original raw strings retained; separate literal worksheet/key.",
+      "purpose": "example fixed symbol rows, codepoint and UTF-8 byte counts, exact totals/maxima and all ties, no-row versus empty-row distinction, original raw strings retained; separate literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 12018
     },
@@ -226,7 +226,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed numerators ±48 and positive denominators 1–12; floor and toward-zero whole values, nonnegative versus signed remainders, exact rational reconstruction and equality flags, separate literal worksheet/key.",
+      "purpose": "example signed numerators ±48 and positive denominators 1–12; floor and toward-zero whole values, nonnegative versus signed remainders, exact rational reconstruction and equality flags, separate literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 11802
     },
@@ -235,7 +235,7 @@
       "catalogue_id": "RE-A11Y-LEVELJUMP-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional ordered paper numbers 1–6, up-one/up-jump/same/down, literal omitted integers on upward jumps, omitted occurrence versus distinct count, net change and singleton, with separate literal worksheet/key.",
+      "purpose": "example ordered paper numbers 1–6, up-one/up-jump/same/down, literal omitted integers on upward jumps, omitted occurrence versus distinct count, net change and singleton, with separate literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 11935
     },
@@ -244,7 +244,7 @@
       "catalogue_id": "RE-ATHOS-VARPART-SQUARESPLIT-001",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional two signed paper-number rows with exact local squared gaps, row-size-weighted squared mean offsets and direct total, equality and zero flags, separate literal worksheet/key.",
+      "purpose": "example two signed paper-number rows with exact local squared gaps, row-size-weighted squared mean offsets and direct total, equality and zero flags, separate literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 11955
     },
@@ -262,7 +262,7 @@
       "catalogue_id": "RE-ATHOS-BASIS-SCALESUBTRACT-001",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional equal paper-number rows and authored multipliers, signed products and subtractions, add-back reconstruction, total identity, unchanged versus zero slots; separate literal worksheet/key.",
+      "purpose": "example equal paper-number rows and authored multipliers, signed products and subtractions, add-back reconstruction, total identity, unchanged versus zero slots; separate literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 11862
     },
@@ -271,7 +271,7 @@
       "catalogue_id": "RE-LEARN-FRACTIONBLEND-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional fractions with authored copy counts, exact per-row and per-copy means, zero total copies explicitly undefined, comparison and literal worksheet/key.",
+      "purpose": "example fractions with authored copy counts, exact per-row and per-copy means, zero total copies explicitly undefined, comparison and literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 11989
     },
@@ -280,7 +280,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-04-DIVIDECHAIN",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed paper-number rows and two authored nonzero signed divisors, exact chained fractions, product divisor and reversed order, multiply-back and total identities; separate literal worksheet/key.",
+      "purpose": "example signed paper-number rows and two authored nonzero signed divisors, exact chained fractions, product divisor and reversed order, multiply-back and total identities; separate literal worksheet/key.",
       "native_tests": 4,
       "package_bytes": 12006
     },
@@ -307,7 +307,7 @@
       "catalogue_id": "RE-ACCESS-HEXPLACE-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional two-symbol uppercase hexadecimal paper cards with place contributions, decimal value, swapped digits, reversal difference and leading zeros; separate literal worksheet and key.",
+      "purpose": "example two-symbol uppercase hexadecimal paper cards with place contributions, decimal value, swapped digits, reversal difference and leading zeros; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 11711
     },
@@ -316,7 +316,7 @@
       "catalogue_id": "RE-ATHOS-RANGE-NESTEDCOUNT-001",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional numbered paper rosters with authored prefixes and subset sizes, exact inside and outside counts, fraction of subsets wholly inside, and empty subset convention; separate literal worksheet and key.",
+      "purpose": "example numbered paper rosters with authored prefixes and subset sizes, exact inside and outside counts, fraction of subsets wholly inside, and empty subset convention; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 11841
     },
@@ -325,7 +325,7 @@
       "catalogue_id": "RE-ARCHIVE-LABELORDER-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional paper symbol-to-color labels, ordered sequences with repeats, positional lookup, distinct labels and unused keys; separate literal worksheet and key.",
+      "purpose": "example paper symbol-to-color labels, ordered sequences with repeats, positional lookup, distinct labels and unused keys; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 12025
     },
@@ -334,7 +334,7 @@
       "catalogue_id": "RE-ATHOS-RANGE-ADJACENTMEAN-001",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed paper-number rows, single-pass adjacent pair means, reverse order, endpoint-sum identity and source mean versus adjacent mean, singleton undefined adjacent mean; separate literal worksheet and key.",
+      "purpose": "example signed paper-number rows, single-pass adjacent pair means, reverse order, endpoint-sum identity and source mean versus adjacent mean, singleton undefined adjacent mean; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 11891
     },
@@ -343,7 +343,7 @@
       "catalogue_id": "RE-NUMSTAB-NEIGHBORPRODUCT-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional signed paper-number row pairs, adjacent products and sums, sign counts, reversal and same-multiset versus same-order comparisons; separate literal worksheet and key.",
+      "purpose": "example signed paper-number row pairs, adjacent products and sums, sign counts, reversal and same-multiset versus same-order comparisons; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 12017
     },
@@ -352,7 +352,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-001-EVENPAIR",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed paper-number rows, even and odd sums for ordered left/right position pairs, four parity groups, reconciled totals and zero/repeated values; separate literal worksheet and key.",
+      "purpose": "example signed paper-number rows, even and odd sums for ordered left/right position pairs, four parity groups, reconciled totals and zero/repeated values; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 11816
     },
@@ -361,7 +361,7 @@
       "catalogue_id": "RE-ARCHIVE-EVENSTRIP-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional paper strip rows with authored counts, odd rows receive a spacer, explicit occupied and spacer positions, empty rows and reconciled totals; separate literal worksheet and key.",
+      "purpose": "example paper strip rows with authored counts, odd rows receive a spacer, explicit occupied and spacer positions, empty rows and reconciled totals; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 11963
     },
@@ -370,7 +370,7 @@
       "catalogue_id": "RE-ATHOS-STURM-SIGNSKIP-001",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional paper signs plus, zero and minus; raw neighboring symbol changes versus nonzero sign flips, original paired positions, intervening zeros and all-zero/singleton distinctions.",
+      "purpose": "example paper signs plus, zero and minus; raw neighboring symbol changes versus nonzero sign flips, original paired positions, intervening zeros and all-zero/singleton distinctions.",
       "native_tests": 4,
       "package_bytes": 11934
     },
@@ -379,7 +379,7 @@
       "catalogue_id": "RE-ECO-COUNTSQUARE-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional signed paper-number rows, frequency-weighted sum of squares versus square of sum, distinct-position pair products and doubled cross-term identity, equality and all-zero flags; separate literal worksheet and key.",
+      "purpose": "example signed paper-number rows, frequency-weighted sum of squares versus square of sum, distinct-position pair products and doubled cross-term identity, equality and all-zero flags; separate literal worksheet and key.",
       "native_tests": 4,
       "package_bytes": 11956
     },
@@ -388,7 +388,7 @@
       "catalogue_id": "RE-ATHOS-NEWTON-DIFFSTEP-001",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed rows of paper numbers, first and second adjacent subtraction differences, restore source and first row using retained start values, endpoint reconciliation and empty versus all-zero flags.",
+      "purpose": "example signed rows of paper numbers, first and second adjacent subtraction differences, restore source and first row using retained start values, endpoint reconciliation and empty versus all-zero flags.",
       "native_tests": 4,
       "package_bytes": 11870
     },
@@ -397,7 +397,7 @@
       "catalogue_id": "RE-ROOT-ZEROEDGE-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional signed paper-number rows, copied left/right/both-edge zero trims, retained interior zeros and positions, original input preservation and all-zero overlap counts.",
+      "purpose": "example signed paper-number rows, copied left/right/both-edge zero trims, retained interior zeros and positions, original input preservation and all-zero overlap counts.",
       "native_tests": 4,
       "package_bytes": 11924
     },
@@ -406,7 +406,7 @@
       "catalogue_id": "RE-ATHOS-STURM-MIRRORPOWER-001",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional signed polynomial coefficient cards and authored integer argument, even/odd split, mirrored values, half-sum and half-difference identities and distinction between value coincidence and coefficient parity.",
+      "purpose": "example signed polynomial coefficient cards and authored integer argument, even/odd split, mirrored values, half-sum and half-difference identities and distinction between value coincidence and coefficient parity.",
       "native_tests": 4,
       "package_bytes": 12045
     },
@@ -415,7 +415,7 @@
       "catalogue_id": "RE-ACCESS-EXTREMACARDS-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional signed number strips, explicit blanks versus zero, all minimum and maximum ties at original one-based positions, spread and all-blank undefined extrema.",
+      "purpose": "example signed number strips, explicit blanks versus zero, all minimum and maximum ties at original one-based positions, spread and all-blank undefined extrema.",
       "native_tests": 4,
       "package_bytes": 11952
     },
@@ -424,7 +424,7 @@
       "catalogue_id": "RE-ATHOS-RESEARCH-05-WHOLECHECK",
       "track": "TheRiversEra / ATHOS",
       "version": "0.1.0",
-      "purpose": "Fictional fractional number strips under, exactly equal to, or over one whole, exact totals and missing or excess quantity.",
+      "purpose": "example fractional number strips under, exactly equal to, or over one whole, exact totals and missing or excess quantity.",
       "native_tests": 4,
       "package_bytes": 11967
     },
@@ -433,7 +433,7 @@
       "catalogue_id": "RE-ROOT-UNITLEAD-001",
       "track": "TheRiversEra",
       "version": "0.1.0",
-      "purpose": "Fictional signed number strips, positive magnitude versus signed leading divider, exact restoration, sign preservation or reversal, separate worksheet and key.",
+      "purpose": "example signed number strips, positive magnitude versus signed leading divider, exact restoration, sign preservation or reversal, separate worksheet and key.",
       "native_tests": 4,
       "package_bytes": 12007
     },
@@ -451,7 +451,7 @@
       "catalogue_id": "SW-15-04",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Offline fictional classroom Boolean expressions using A-D, AND/OR and parentheses, expanded conjunctions, full truth-table equivalence and separate learner/teacher packet with exact replay.",
+      "purpose": "Offline example classroom Boolean expressions using A-D, AND/OR and parentheses, expanded conjunctions, full truth-table equivalence and separate learner/teacher packet with exact replay.",
       "native_tests": 5,
       "package_bytes": 17489
     },
@@ -496,7 +496,7 @@
       "catalogue_id": "SW-17-04",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional authored line-card title marker candidates, fallback positions and exact selected text, with separate literal worksheet and key.",
+      "purpose": "example authored line-card title marker candidates, fallback positions and exact selected text, with separate literal worksheet and key.",
       "native_tests": 5,
       "package_bytes": 16882
     },
@@ -505,7 +505,7 @@
       "catalogue_id": "SW-13-05",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional authored dyadic number cards with center, radius and probe; exact endpoints, displacement, absolute distance and inside/boundary/outside classification, including zero radius; separate literal worksheet and key.",
+      "purpose": "example authored dyadic number cards with center, radius and probe; exact endpoints, displacement, absolute distance and inside/boundary/outside classification, including zero radius; separate literal worksheet and key.",
       "native_tests": 5,
       "package_bytes": 15846
     },
@@ -514,7 +514,7 @@
       "catalogue_id": "SW-17-04",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional bounded printable ASCII line cards, token shapes, exact span positions, fixed lexical word/prefix/line-marker omission reasons and counts; separate literal worksheet/key.",
+      "purpose": "example bounded printable ASCII line cards, token shapes, exact span positions, fixed lexical word/prefix/line-marker omission reasons and counts; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 17547
     },
@@ -523,7 +523,7 @@
       "catalogue_id": "SW-04-05",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional ASCII digit/dot/hyphen cards, single/span/subindex/other classification, explicit increasing flag, component integer values, literal worksheet and answer key.",
+      "purpose": "example ASCII digit/dot/hyphen cards, single/span/subindex/other classification, explicit increasing flag, component integer values, literal worksheet and answer key.",
       "native_tests": 5,
       "package_bytes": 15657
     },
@@ -532,7 +532,7 @@
       "catalogue_id": "SW-16-03",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional fixed ASCII punctuation and letter/number cards with literal character-prefix transformation, marked positions and exact length arithmetic; separate literal worksheet/key.",
+      "purpose": "example fixed ASCII punctuation and letter/number cards with literal character-prefix transformation, marked positions and exact length arithmetic; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 14792
     },
@@ -541,7 +541,7 @@
       "catalogue_id": "SW-16-04",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional restricted letter/digit/space/hyphen marks, pure normalization, invalid positions, duplicate canonical marks and explicit set intersections, differences and union; separate literal worksheet/key.",
+      "purpose": "example restricted letter/digit/space/hyphen marks, pure normalization, invalid positions, duplicate canonical marks and explicit set intersections, differences and union; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 15151
     },
@@ -550,7 +550,7 @@
       "catalogue_id": "SW-16-05",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional letter/digit/dot/hyphen marks, case-sensitive one-part versus two-part shape, explicit base and child position witnesses, duplicate and other marks, separate literal worksheet/key.",
+      "purpose": "example letter/digit/dot/hyphen marks, case-sensitive one-part versus two-part shape, explicit base and child position witnesses, duplicate and other marks, separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 14911
     },
@@ -559,7 +559,7 @@
       "catalogue_id": "SW-16-05",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional A/B/0/1 paper-symbol rows with one blank per edge, overlapping three-position windows, explicit positions, distinct and repeated counts and total conservation; separate literal worksheet/key.",
+      "purpose": "example A/B/0/1 paper-symbol rows with one blank per edge, overlapping three-position windows, explicit positions, distinct and repeated counts and total conservation; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 14638
     },
@@ -568,7 +568,7 @@
       "catalogue_id": "SW-01-04",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional bounded decimal strings ±12 with up to eight fractional digits, exact millionfold scale, integrality, signed floor and ceiling bounds on both scales, exact fraction above lower; separate literal worksheet/key.",
+      "purpose": "example bounded decimal strings ±12 with up to eight fractional digits, exact millionfold scale, integrality, signed floor and ceiling bounds on both scales, exact fraction above lower; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 15367
     },
@@ -577,7 +577,7 @@
       "catalogue_id": "SW-11-06",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional fixed two-string objects with restricted Unicode symbols and escaped characters, exact raw character and UTF-8 counts, Unicode-preserving versus ASCII-escaped JSON lengths and structural overhead; separate literal worksheet/key.",
+      "purpose": "example fixed two-string objects with restricted Unicode symbols and escaped characters, exact raw character and UTF-8 counts, Unicode-preserving versus ASCII-escaped JSON lengths and structural overhead; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 15230
     },
@@ -586,7 +586,7 @@
       "catalogue_id": "SW-28-03",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional dimensionless twentieth-fraction pairs, plain ratio versus identical positive offset, exact reduced fractions, signed difference and zero-denominator undefined; separate literal worksheet/key.",
+      "purpose": "example dimensionless twentieth-fraction pairs, plain ratio versus identical positive offset, exact reduced fractions, signed difference and zero-denominator undefined; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 14325
     },
@@ -595,7 +595,7 @@
       "catalogue_id": "SW-30-03",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional fixed letter/digit and separator cards, maximal runs with original positions, type transitions, dropped positions and normalized counts; separate literal worksheet/key.",
+      "purpose": "example fixed letter/digit and separator cards, maximal runs with original positions, type transitions, dropped positions and normalized counts; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 14558
     },
@@ -604,7 +604,7 @@
       "catalogue_id": "SW-06-02",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional bounded paper rows with nonzero coordinate pairs, authored proposed positions, order, bounds and zero-value checks, exact reconstructed row and comparison; separate literal worksheet/key.",
+      "purpose": "example bounded paper rows with nonzero coordinate pairs, authored proposed positions, order, bounds and zero-value checks, exact reconstructed row and comparison; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 15136
     },
@@ -613,7 +613,7 @@
       "catalogue_id": "SW-11-06",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional integer number cards 0–999, decimal widths, place values, interval endpoints, steps to next width and grouped positions; separate literal worksheet/key.",
+      "purpose": "example integer number cards 0–999, decimal widths, place values, interval endpoints, steps to next width and grouped positions; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 15007
     },
@@ -622,7 +622,7 @@
       "catalogue_id": "SW-16-04",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Nine fixed fictional whole glyphs, fold/decomposition and ASCII projection witnesses, kept and dropped code point positions and counts; separate literal worksheet/key.",
+      "purpose": "Nine fixed example whole glyphs, fold/decomposition and ASCII projection witnesses, kept and dropped code point positions and counts; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 15109
     },
@@ -631,7 +631,7 @@
       "catalogue_id": "SW-20-05",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional A–D symbol sequences and authored per-position sets, prior-set intersection/difference, later versus absent membership and positional witnesses; separate literal worksheet/key.",
+      "purpose": "example A–D symbol sequences and authored per-position sets, prior-set intersection/difference, later versus absent membership and positional witnesses; separate literal worksheet/key.",
       "native_tests": 5,
       "package_bytes": 15422
     },
@@ -640,7 +640,7 @@
       "catalogue_id": "SW-18-03",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional signed triangular tables, unordered-pair lookup and reversal, symmetric expansion with null diagonal, exact counts and sums; separate literal worksheet and key.",
+      "purpose": "example signed triangular tables, unordered-pair lookup and reversal, symmetric expansion with null diagonal, exact counts and sums; separate literal worksheet and key.",
       "native_tests": 5,
       "package_bytes": 15308
     },
@@ -649,7 +649,7 @@
       "catalogue_id": "SW-23-06",
       "track": "StackWeft",
       "version": "0.1.0",
-      "purpose": "Fictional dimensionless base-60 place values, weighted terms, successor and carries, exact reconstruction, separate worksheet and key.",
+      "purpose": "example dimensionless base-60 place values, weighted terms, successor and carries, exact reconstruction, separate worksheet and key.",
       "native_tests": 5,
       "package_bytes": 14791
     }

@@ -36,23 +36,23 @@
       "name": "RowBoundary Cards Studio",
       "documentation": "https://github.com/mitty93-lang/TheRiversEra/blob/f0462255bfefb336d32e156695fd0e2b6ebe7c8f/releases/RE-ARCHIVE-ROWBOUNDARYCARDS-001/v0.1.0/README.md",
       "catalogue_id": "RE-ARCHIVE-ROWBOUNDARYCARDS-001",
-      "evidence": "Literal fictional classroom text-rendering and row boundaries; eight native tests and 80 separate manual comparisons."
+      "evidence": "Literal example classroom text-rendering and row boundaries; eight native tests and 80 separate manual comparisons."
     },
     {
       "name": "ParallelOrder Classroom",
       "documentation": "https://github.com/mitty93-lang/StackWeft/blob/8ad122ec9a6b281d71a7b3ade5a7d2f83accab4f/releases/parallelorder-classroom/v0.1.0/README.md",
       "catalogue_id": "SW-28-06",
-      "evidence": "Classroom exercise for ordering fictional sequences."
+      "evidence": "Classroom exercise for ordering example sequences."
     },
     {
       "name": "Millionth Cards Classroom",
       "documentation": "https://github.com/mitty93-lang/StackWeft/blob/8ad122ec9a6b281d71a7b3ade5a7d2f83accab4f/releases/millionth-cards-classroom/v0.1.0/README.md",
       "catalogue_id": "SW-01-04",
-      "evidence": "Exact decimal-scale arithmetic exercise for fictional numbers."
+      "evidence": "Exact decimal-scale arithmetic exercise for example numbers."
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "67fbf5587d982670e1b8ae95402c2b8d0898ab2e0f8b9ef51976bc1704a39e21",
+  "portfolio_sha256": "0bb25d60fbbf1fd63c05263b5772129538a1238d998783e5bb0cf8cf3de3ba76",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,
@@ -109,7 +109,7 @@
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
   "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
-  "independent_mirror": "https://tulip-rush-rock.pagey.site/",
+  "independent_mirror": "https://walnut-kingfisher-almond.pagey.site/",
   "historical_release_catalogue": {
     "archive_cards": 1512,
     "workstreams": 6,
@@ -190,7 +190,7 @@
     {
       "title": "Interactive AI and original digital experiences",
       "programs": "Synthicsoft World Engine · ARKFALL · BranchLedger",
-      "summary": "Original interactive browser worlds, fictional gameplay, environmental presentation, exploration, narrative progression and media personalization research.",
+      "summary": "Original interactive browser worlds, game-world, environmental presentation, exploration, narrative progression and media personalization research.",
       "status": "Browser demonstrations and documented projects"
     },
     {
@@ -217,5 +217,10 @@
       "summary": "A unified programme spanning software architecture, research planning, mathematics, evaluation, educational products and creative projects.",
       "status": "Historical work families and 1,512 archive records"
     }
-  ]
+  ],
+  "project_profiles": {
+    "count": 34,
+    "url": "https://synthicsoft-labs-2026-showcase.deed.page/projects.html",
+    "data": "https://synthicsoft-labs-2026-showcase.deed.page/projects.json"
+  }
 }

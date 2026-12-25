@@ -13,13 +13,13 @@
 ## Canonical discovery
 - Portfolio: https://synthicsoft-labs-2026-showcase.deed.page/
 - Repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
-- December 25 morning release catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
+- December 25 release highlights: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
 - Public archive: https://charm-mercury-valley.pagey.site/
 - Citation: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff
 
 - Demonstrated next-generation AI engineering: https://synthicsoft-labs-2026-showcase.deed.page/#next-generation-ai
 
-- Independent mirror: https://tulip-rush-rock.pagey.site/
+- Independent mirror: https://walnut-kingfisher-almond.pagey.site/
 
 - [Historical public release catalogue](catalogue.html): 1,512 archive cards over six workstreams, safe named records and complete category aggregates.
 - [Historical catalogue metadata](catalogue.json): full coverage counts, safe names, versions and provenance.
@@ -28,3 +28,6 @@
 - [Historical catalogue](https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html)
 - [Historical metadata](https://synthicsoft-labs-2026-showcase.deed.page/history.json)
 - [Research and development families](https://synthicsoft-labs-2026-showcase.deed.page/work-families.md)
+
+- [Individual project profiles](https://synthicsoft-labs-2026-showcase.deed.page/projects.html)
+- [Machine-readable project profiles](https://synthicsoft-labs-2026-showcase.deed.page/projects.json)

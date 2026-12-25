@@ -6,6 +6,9 @@ A year of original AI research, mathematical systems, continuous product enginee
 
 Synthicsoft Labs brings an extensive body of work together around the central engineering challenges of advanced AI: reasoning, persistent context, memory, coordinated work, evaluation, interoperability, continuous improvement, and reliable delivery. The 2026 showcase presents the frameworks, software, research outcomes and demonstrations that make up that program.
 
+
+[Explore individual projects: what they do, their applications and accomplishments](PROJECTS.md)
+
 ## 2026 capabilities and achievements
 
 ### Continuity, context and memory
@@ -60,7 +63,7 @@ Authorship, bibliographic records, versioned documentation, dated research prese
 ### Interactive AI and original digital experiences
 **Synthicsoft World Engine · ARKFALL · BranchLedger**
 
-Original interactive browser worlds, fictional gameplay, environmental presentation, exploration, narrative progression and media personalization research.
+Original interactive browser worlds, game-world, environmental presentation, exploration, narrative progression and media personalization research.
 
 *Browser demonstrations and documented projects.*
 
