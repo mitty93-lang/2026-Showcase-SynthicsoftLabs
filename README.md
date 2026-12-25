@@ -4,7 +4,7 @@
 
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
 
-[**Visit the interactive company showcase**](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site) · [Official company website](https://synthicsoftlabs.com/) · [Company GitHub organization](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/)
+[**Visit the interactive company showcase**](https://synthicsoft-labs-2026-showcase.onrender.com) · [Official company website](https://synthicsoftlabs.com/) · [Company GitHub organization](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/)
 
 ## Engineering next-generation AI
 
@@ -14,18 +14,18 @@ Synthicsoft Labs develops original AI architecture, persistent context and memor
 
 | Capability area | Systems and projects | What the work addresses |
 |---|---|---|
-| [Enterprise workforce automation](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#synthicforce) | SynthicForce | Autonomous workforce platform for coordinated company functions and delivery. |
-| [AI continuity, context and memory](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#kairos) | KAIROS · RIVERS · Cathedral | Sustained work, retained context and coordinated reasoning across exchanges. |
-| [Mathematical intelligence](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#athos) | ATHOS · Rivers Metric · SynthicSpark · RSHL | Formal mathematics, geometric systems and software-model results. |
-| [Autonomous research and engineering](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#suarl) | SUARL · The Rivers Era · StackWeft | A documented continuous engineering lifecycle with original software outcomes. |
-| [Research coordination](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#long-table) | Long Table · ALETHEIA · MACHINA | Connected workstreams and continuity of research and engineering. |
-| [AI evaluation](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#phalluscounter) | PhallusCounter · Conversation Practice | Outcome scoring, structured response-quality categories, and repeatable review. |
-| [Structured information and document software](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#stackweft) | StackWeft · ContextParcel · PaperIndex · LessonWeave | Local tools for document preparation, organization, evaluation and education. |
-| [Accessibility](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#switchdraft) | SwitchDraft · ArchiveCard · OutlineCraft | Human-facing reading, editing and document organization software. |
-| [Storage and mathematical research](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#mobius-edge-storage-rev-a) | Möbius Edge Storage · SynthicSpark · Synthesis | Mathematical modeling, geometry and the documented storage-study results. |
-| [Interactive software](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#synthicsoft-world-engine) | Synthicsoft World Engine · ARKFALL · BranchLedger | Original browser experiences, game progression and digital-world development. |
-| [Research publications and provenance](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#rivers-archive) | Rivers Archive · GrantReceipt | Dated research bibliography, authorship, public records and software provenance. |
-| [Broader engineering](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html#portal) | Portal · Nessy · CartonGrid | Connected historical research and practical software-work families. |
+| [Enterprise workforce automation](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#synthicforce) | SynthicForce | Autonomous workforce platform for coordinated company functions and delivery. |
+| [AI continuity, context and memory](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#kairos) | KAIROS · RIVERS · Cathedral | Sustained work, retained context and coordinated reasoning across exchanges. |
+| [Mathematical intelligence](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#athos) | ATHOS · Rivers Metric · SynthicSpark · RSHL | Formal mathematics, geometric systems and software-model results. |
+| [Autonomous research and engineering](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#suarl) | SUARL · The Rivers Era · StackWeft | A documented continuous engineering lifecycle with original software outcomes. |
+| [Research coordination](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#long-table) | Long Table · ALETHEIA · MACHINA | Connected workstreams and continuity of research and engineering. |
+| [AI evaluation](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#phalluscounter) | PhallusCounter · Conversation Practice | Outcome scoring, structured response-quality categories, and repeatable review. |
+| [Structured information and document software](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#stackweft) | StackWeft · ContextParcel · PaperIndex · LessonWeave | Local tools for document preparation, organization, evaluation and education. |
+| [Accessibility](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#switchdraft) | SwitchDraft · ArchiveCard · OutlineCraft | Human-facing reading, editing and document organization software. |
+| [Storage and mathematical research](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#mobius-edge-storage-rev-a) | Möbius Edge Storage · SynthicSpark · Synthesis | Mathematical modeling, geometry and the documented storage-study results. |
+| [Interactive software](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#synthicsoft-world-engine) | Synthicsoft World Engine · ARKFALL · BranchLedger | Original browser experiences, game progression and digital-world development. |
+| [Research publications and provenance](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#rivers-archive) | Rivers Archive · GrantReceipt | Dated research bibliography, authorship, public records and software provenance. |
+| [Broader engineering](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html#portal) | Portal · Nessy · CartonGrid | Connected historical research and practical software-work families. |
 
 
 ## Explore the showcase
@@ -43,12 +43,12 @@ Synthicsoft Labs develops original AI architecture, persistent context and memor
 
 [![SynthicForce enterprise workforce](infographic-synthicforce.svg)](VISUALS.md)
 
-[Explore all company visuals](VISUALS.md) · [Browse project explanations](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html)
+[Explore all company visuals](VISUALS.md) · [Browse project explanations](https://synthicsoft-labs-2026-showcase.onrender.com/projects.html)
 
 ## Authorship and publication
 
 Synthicsoft Labs LLC · Adam Joseph Rivers, CEO & Founder. This public showcase presents original company work through descriptions, outcomes, public research references, and presentation graphics. Proprietary implementations and private materials remain with their creator.
 
-**Public websites:** [Current interactive showcase](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Independent visual mirror](https://pigeon-lemon-moss.pagey.site/).
+**Public websites:** [Current interactive showcase](https://synthicsoft-labs-2026-showcase.onrender.com) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Independent visual mirror](https://pigeon-lemon-moss.pagey.site/).
 
 [Official company website](https://synthicsoftlabs.com/) · [GitHub organization](https://github.com/SynthicsoftLabs) · [Founder profile](https://www.linkedin.com/in/adamriverssynthicceo/).

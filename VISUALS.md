@@ -2,7 +2,7 @@
 
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
 
-[Open the interactive company showcase](https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/#infographics)
+[Open the interactive company showcase](https://synthicsoft-labs-2026-showcase.onrender.com/#infographics)
 
 ## SynthicForce enterprise workforce
 

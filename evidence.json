@@ -280,5 +280,6 @@
     "objective": "The engineering goals driving next-generation AI include persistent intelligence, reasoning, context and memory, coordinated autonomy, continuous improvement, enterprise workforce automation, and reliable delivery. Synthicsoft Labs has developed original frameworks, software, mathematical systems, and research results across these objectives.",
     "portfolio_summary": "KAIROS and RIVERS address continuity and reasoning; ATHOS, the Rivers Metric and SynthicSpark advance mathematical intelligence; SUARL connects research with sustained engineering and release; SynthicForce brings AI workforce coordination to enterprise workflows; StackWeft and The Rivers Era turn research into usable software. The 2026 Showcase presents the company’s work, accomplishments and demonstrations under one roof."
   },
-  "current_archive_stats": "https://raw.githubusercontent.com/mitty93-lang/2026-Showcase-SynthicsoftLabs/main/portfolio-stats.json"
+  "current_archive_stats": "https://raw.githubusercontent.com/mitty93-lang/2026-Showcase-SynthicsoftLabs/main/portfolio-stats.json",
+  "independent_showcase_host": "https://synthicsoft-labs-2026-showcase.onrender.com/"
 }
