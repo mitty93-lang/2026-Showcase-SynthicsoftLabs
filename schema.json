@@ -22,7 +22,7 @@
       "@id": "https://synthicsoft-labs-2026-showcase.deed.page/#portfolio",
       "url": "https://synthicsoft-labs-2026-showcase.deed.page/",
       "name": "Synthicsoft Labs 2026 Showcase",
-      "description": "Research, engineering capability portfolio, documented mathematical work, software releases, qualification results and research archive.",
+      "description": "Whole-body research and engineering showcase across AI architecture, mathematical research, software, publications and historical archive records.",
       "datePublished": "2026-12-25",
       "creator": {
         "@type": "Person",
@@ -400,6 +400,18 @@
       "sameAs": [
         "https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs",
         "https://lark-calm-granite.pagey.site/"
+      ],
+      "hasPart": [
+        {
+          "@type": "CollectionPage",
+          "name": "Historical release catalogue",
+          "url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Research and development family map",
+          "url": "https://synthicsoft-labs-2026-showcase.deed.page/work-families.md"
+        }
       ]
     }
   ]

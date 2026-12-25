@@ -52,7 +52,7 @@
     }
   ],
   "canonical_citation": "https://github.com/mitty93-lang/TheRiversEra/blob/main/CITATION.cff",
-  "portfolio_sha256": "75831a41d0294a2bbd614c8335dd7d35f6fcc7a8fbf8e61329b1c864dd9d2ba4",
+  "portfolio_sha256": "28aff30d98092979df7d6d6fe58c558e4477c928c58d1f557f9b4b02fe65d12f",
   "historical_research": {
     "SUARL": {
       "design_stage_count": 50,
@@ -97,7 +97,7 @@
     "public_archive": {
       "distinct_zenodo_doi_references": 59,
       "status": "distinct DOI references counted in preserved archive snapshot, not resolver checks or new deposits",
-      "documentation": "https://synthicsoft-release-archive-8c41.deed.page/",
+      "documentation": "https://charm-mercury-valley.pagey.site/",
       "selected_archived_citations": [
         "10.5281/zenodo.25285183",
         "10.5281/zenodo.25282997"
@@ -109,5 +109,39 @@
   "independent_release_archive": "https://charm-mercury-valley.pagey.site/",
   "public_native_tests": 328,
   "public_catalogue_url": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json",
-  "independent_mirror": "https://lark-calm-granite.pagey.site/"
+  "independent_mirror": "https://lark-calm-granite.pagey.site/",
+  "historical_release_catalogue": {
+    "archive_cards": 1512,
+    "workstreams": 6,
+    "distinct_visible_title_version_labels": 1400,
+    "named_cards": 111,
+    "category_only_cards": 1401,
+    "archive_snapshot_sha256": "d0ce28bcf9e825de6b5a4d4ac1f40d9956beb38dc5eb766f38caa940db04823e",
+    "catalogue": "catalogue.html",
+    "machine_readable": "catalogue.json"
+  },
+  "historical_coverage": {
+    "archive_records": 1512,
+    "archive_zip_records": 1511,
+    "DOI_edition_references": 59,
+    "historical_work_families": 15,
+    "current_release_index_rows": {
+      "TheRiversEra": 629,
+      "StackWeft": 327
+    },
+    "counts_overlap": true,
+    "historical_catalogue": "https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html",
+    "machine_readable": "https://synthicsoft-labs-2026-showcase.deed.page/history.json",
+    "family_map": "https://synthicsoft-labs-2026-showcase.deed.page/work-families.md",
+    "named_archive_cards": 111,
+    "generalized_archive_cards": 1401,
+    "workstream_totals": {
+      "The Rivers Era": 529,
+      "StackWeft": 266,
+      "SENTINEL": 260,
+      "NULLIFY": 234,
+      "DeepThan0sSnap": 161,
+      "TryHardToxin": 62
+    }
+  }
 }

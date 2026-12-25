@@ -1,0 +1,786 @@
+{
+  "title": "Historical public release archive catalogue",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "snapshot": "2026-12-25 morning public archive hub",
+  "archive_cards": 1512,
+  "distinct_archived_card_keys": 1512,
+  "distinct_visible_workstream_title_version_labels": 1400,
+  "additional_cards_sharing_visible_labels": 112,
+  "named_archive_cards": 111,
+  "distinct_named_label_groups": 111,
+  "generalized_archive_cards": 1401,
+  "workstreams": [
+    {
+      "name": "The Rivers Era",
+      "archive_records": 529,
+      "named_records": 74,
+      "generalized_records": 455,
+      "generalized_version_totals": {
+        "0.1.0": 438,
+        "0.2.0": 15,
+        "Rev A": 1,
+        "Rev B": 1
+      }
+    },
+    {
+      "name": "StackWeft",
+      "archive_records": 266,
+      "named_records": 36,
+      "generalized_records": 230,
+      "generalized_version_totals": {
+        "0.1.0": 182,
+        "0.1.1": 6,
+        "0.1.10": 1,
+        "0.1.11": 1,
+        "0.1.12": 1,
+        "0.1.13": 1,
+        "0.1.14": 1,
+        "0.1.15": 1,
+        "0.1.16": 1,
+        "0.1.17": 1,
+        "0.1.18": 1,
+        "0.1.19": 1,
+        "0.1.2": 4,
+        "0.1.20": 1,
+        "0.1.21": 1,
+        "0.1.22": 1,
+        "0.1.23": 1,
+        "0.1.24": 1,
+        "0.1.25": 1,
+        "0.1.26": 1,
+        "0.1.27": 1,
+        "0.1.28": 1,
+        "0.1.29": 2,
+        "0.1.3": 2,
+        "0.1.4": 2,
+        "0.1.5": 1,
+        "0.1.6": 1,
+        "0.1.7": 1,
+        "0.1.8": 1,
+        "0.1.9": 1,
+        "0.2.0": 6,
+        "0.3.0": 2
+      }
+    },
+    {
+      "name": "SENTINEL",
+      "archive_records": 260,
+      "named_records": 0,
+      "generalized_records": 260,
+      "generalized_version_totals": {
+        "0.1.0": 257,
+        "0.2.0": 3
+      }
+    },
+    {
+      "name": "NULLIFY",
+      "archive_records": 234,
+      "named_records": 0,
+      "generalized_records": 234,
+      "generalized_version_totals": {
+        "0.1.0": 230,
+        "0.1.1": 3,
+        "0.2.0": 1
+      }
+    },
+    {
+      "name": "DeepThan0sSnap",
+      "archive_records": 161,
+      "named_records": 1,
+      "generalized_records": 160,
+      "generalized_version_totals": {
+        "0.1.0": 160
+      }
+    },
+    {
+      "name": "TryHardToxin",
+      "archive_records": 62,
+      "named_records": 0,
+      "generalized_records": 62,
+      "generalized_version_totals": {
+        "0.1.0": 56,
+        "0.1.0-source-preview": 2,
+        "0.1.1": 2,
+        "version unlisted": 2
+      }
+    }
+  ],
+  "named_release_groups": [
+    {
+      "workstream": "DeepThan0sSnap",
+      "name": "CaptionAssembly",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "AlnumRun Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "AsciiForm Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "ContextParcel Workbench",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "Coordinate Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "CoursePulse Coverage Desk",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "CoverTiles Classroom Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "DistanceBand Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "EarlierSet Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "EscapeCards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "IndicatorGraph",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "JsonLength Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "KeyPath Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "LabelLink Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "LessonWeave Planner",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "LogicCards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "LuminanceCards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "Millionth Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "MultiplicityCards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "OffsetRatio Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "OrdinalShapes Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "PairFoundry",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "PairTriangle Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "PaperIndex Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "ParallelOrder Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "PlaceWidth Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "ReportWeft",
+      "version": "0.1.1",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "ReportWeft",
+      "version": "0.2.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "ShiftPanel FormStudio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "SixtyPlace Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "SpotLedger Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "SyntaxWeft",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "TagSet Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "TitleMark Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "TokenPattern Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "Triplet Cards Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "StackWeft",
+      "name": "WordLayers Classroom",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS AdjacentMean Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS BandEquation Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS BeadRun Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS BlockProfile Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS CircleChord Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS CoefficientStep Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS ColorCount Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS CommonFactor Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS DeltaBalance Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS DiffStep Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS DivideChain Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS EvenPair Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS FractionNeighbors Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS GapRatio Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS MeanStrip Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS MedianTrace Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS MirrorPower Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS MomentCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS NestedCount Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS PartitionTiles Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS PartLength Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS PolynomialNorms Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS RatioOrder Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS RootCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS ScaleSubtract Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS SignedDivide Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS SignSkip Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS SquareSplit Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS SumTiles Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS TreeSubset Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS TriangleArea Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS TripleCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ATHOS WholeCheck Cards",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "BookCode Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "BookIDReview",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "CenterShift Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "CiteGate",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ClockCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "CountSquare Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "CueFolio Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "DecimalView Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "EditTrace",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "EvenStrip Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ExhibitBag Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ExtremaCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "FieldCards Classroom Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "FourFill Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "FractionBasis",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "FractionBlend Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "FrameFraction Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "GlyphRows Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "GrayStep Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "HeaderCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "HexPlace Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "LabelOrder Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "LegendPrint Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "LetterPair Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "LevelJump Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "MonthStrip Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "NeighborProduct Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "NormalizationCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "OutlineCraft Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "PageNest",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "PercentileCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "QuantileBench",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "RoundBand Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "RowBoundary Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ShareCards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "TagShape Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "TextTable Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "UnitLead Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "WeekBoundary Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "WeightStatus Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    },
+    {
+      "workstream": "The Rivers Era",
+      "name": "ZeroEdge Cards Studio",
+      "version": "0.1.0",
+      "archive_records": 1
+    }
+  ],
+  "canonical_indexes_observed_separately": {
+    "The Rivers Era": 629,
+    "StackWeft": 327
+  },
+  "provenance": {
+    "public_archive_snapshot": "Synthicsoft historical release archive hub, morning 2026-12-25",
+    "snapshot_sha256": "d0ce28bcf9e825de6b5a4d4ac1f40d9956beb38dc5eb766f38caa940db04823e",
+    "count_semantics": "Archive cards are records, not necessarily unique products. Repeated visible titles/versions may describe distinct historical records. Canonical counts and morning register overlap the historical snapshot and must not be added."
+  },
+  "presentation_scope": "Known benign public titles with inert version and count metadata only; all remaining historical cards are represented in generalized workstream/version groups. No source links, binary downloads, private identifiers or technical methods."
+}

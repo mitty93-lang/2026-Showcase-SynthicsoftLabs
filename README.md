@@ -5,7 +5,19 @@
 ## Research and engineering capability portfolio
 
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**  
-Reporting snapshot: December 25, 2026, morning release register. Public-facing capability summary; documentation references only.
+2026 portfolio edition · December 25, 2026. Research, engineering and historical release record.
+
+## Whole-body research and engineering portfolio
+
+**1,512 archived public release records · 59 DOI edition references · 15 historical work families.**
+
+The Synthicsoft Labs portfolio spans AI architecture, reasoning, context, memory, continuity, mathematical research, software engineering, accessibility, creative applications, interactive worlds, research publishing and archival preservation. The historical work-directory inventories and complete preserved archive extend across the research program, while the December 25 morning register is a recent reporting interval.
+
+- [Historical catalogue](HISTORICAL-CATALOGUE.md) · [Browsable online catalogue](https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html)
+- [Complete historical catalogue (machine-readable)](https://synthicsoft-labs-2026-showcase.deed.page/history.json)
+- [Research and development family map](WORK-FAMILIES.md)
+- [Public archive](https://charm-mercury-valley.pagey.site/)
+- The current TheRiversEra and StackWeft release indices contain 629 and 327 versioned records respectively; archive and index records overlap and are not added together.
 
 ### Executive overview
 
@@ -52,11 +64,11 @@ Phallus Counter is a documented offline outcome scoreboard for reviewing AI repl
 [Phallus Counter public release description](https://github.com/mitty93-lang/StackWeft/blob/projects/phallus-counter/projects/phallus-counter/README.md) · [Rivers–KAIROS Conversation Practice public guide](https://github.com/mitty93-lang/StackWeft/blob/main/projects/rivers-kairos-conversation-practice/PRACTICE-GUIDE.md)
 
 ### Research archive and bibliographic record
-The preserved public archive snapshot contains **59 distinct Zenodo DOI references**. This is an archive-record count, not 59 newly deposited works in the morning release register, and does not assert present resolver availability or independent scientific validation. Selected archived mathematical citation entries include *Rshl Mobiusmath Formalization* (DOI 10.5281/zenodo.25285183) and *Alternating Recurrences, Weighted Self-Maps, and the Möbius Deck Transformation* (DOI 10.5281/zenodo.25282997). These are bibliographic references as listed in the archive. The release archive provides the historical public record.
+The preserved public archive snapshot contains **59 distinct Zenodo DOI references**. This is an archive-record count, not 59 newly deposited works in the morning release register, and does not assert present resolver availability or independent scientific validation. Selected archived mathematical citation entries include *Rshl Mobiusmath Formalization* (DOI 10.5281/zenodo.25285183) and *Alternating Recurrences, Weighted Self-Maps, and the Möbius Deck Transformation* (DOI 10.5281/zenodo.25282997). These are bibliographic references as listed in the archive. The release archive provides the historical public record, and the historical showcase catalogue presents it in browsable form.
 
 [Permanent Synthicsoft release archive](https://charm-mercury-valley.pagey.site/) · [Archived MöbiusMath citation](https://doi.org/10.5281/zenodo.25285183) · [Archived Möbius deck transformation citation](https://doi.org/10.5281/zenodo.25282997)
 
-## 3. Release-register snapshot
+## 3. December 25 morning release register
 
 **72 verified public releases** in the defined morning reporting register, with **24 independently qualified private products** recorded separately. The register therefore accounts for 96 entries at this reporting cutoff, not a lifetime total. The 24 private entries are reported only as an aggregate; their names, versions, links, identities and content are not disclosed.
 

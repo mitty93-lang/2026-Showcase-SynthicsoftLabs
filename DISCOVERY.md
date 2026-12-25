@@ -14,3 +14,8 @@
 - Citation metadata: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff
 
 The canonical website provides indexable HTML, a sitemap, robots.txt, canonical URL, structured Schema.org metadata, Open Graph metadata, a public release catalogue, citation metadata and an AI-readable llms.txt. The mirror references the canonical website.
+
+## Historical portfolio discovery
+- Historical catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html
+- Machine-readable history: https://synthicsoft-labs-2026-showcase.deed.page/history.json
+- Research families: https://synthicsoft-labs-2026-showcase.deed.page/work-families.md
