@@ -7,7 +7,7 @@ The engineering goals driving next-generation AI include persistent intelligence
 KAIROS and RIVERS address continuity and reasoning; ATHOS, the Rivers Metric and SynthicSpark advance mathematical intelligence; SUARL connects research with sustained engineering and release; SynthicForce brings AI workforce coordination to enterprise workflows; StackWeft and The Rivers Era turn research into usable software. The 2026 Showcase presents the company’s work, accomplishments and demonstrations under one roof.
 
 
-[![Synthicsoft Labs official wordmark](brand-logo.png)](https://synthicsoftlabs.com/)
+[![Synthicsoft Labs official wordmark](https://raw.githubusercontent.com/SynthicsoftLabs/.github/main/assets/dark-banner.jpg)](https://synthicsoftlabs.com/)
 
 **[Visit the branded 2026 Showcase](https://pigeon-lemon-moss.pagey.site/)**
 

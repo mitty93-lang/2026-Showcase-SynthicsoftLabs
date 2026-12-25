@@ -1,6 +1,6 @@
 # Synthicsoft Labs LLC — 2026 Company Showcase
 
-[![Synthicsoft Labs — Innovative Software Solutions](brand-logo.png)](https://synthicsoftlabs.com/)
+[![Synthicsoft Labs — Innovative Software Solutions](https://raw.githubusercontent.com/SynthicsoftLabs/.github/main/assets/dark-banner.jpg)](https://synthicsoftlabs.com/)
 
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
 
