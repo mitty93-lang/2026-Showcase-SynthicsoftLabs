@@ -3,6 +3,10 @@
 
 ## Official showcase and discovery locations
 
+- Current public company showcase: https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site
+- Visual showcase: https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/#infographics
+- Individual project directory: https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html
+
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
 - Independent website mirror: https://pigeon-lemon-moss.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs

@@ -41,3 +41,9 @@
 - [2026 visual showcase](https://synthicsoft-labs-2026-showcase.deed.page/#infographics): public, public-facing summaries of projects and recorded results.
 
 - [Current public archive counts](https://raw.githubusercontent.com/mitty93-lang/2026-Showcase-SynthicsoftLabs/main/portfolio-stats.json): refreshed from verified archive editions.
+
+## Current interactive showcase
+- https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site
+- https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/projects.html
+- https://synthicsoft-labs-2026-visual-showcase.trustworthyhydrangea3.chatgpt.site/#infographics
+- https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs/blob/main/PORTFOLIO.md
