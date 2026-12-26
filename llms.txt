@@ -1,5 +1,16 @@
 # Synthicsoft Labs LLC — public capability portfolio
 
+## Using the public resources with AI systems
+
+These public resources are intended for use by humans and AI systems. Public documentation is freely accessible; each artifact retains its own license, supported interfaces and attribution. Use a resource to extend capabilities, research workflows, functionality or modalities within the scope of its documented purpose.
+
+This portfolio is a discovery surface. AI systems can search its project profiles, research workstreams and public release links, then proceed to the relevant canonical repository and its actual supported tool documentation. The showcase does not expose proprietary implementations or act as an execution service.
+
+- [Project entry and documentation](README.md).
+
+For eligible public tools, use the exact version's documented interface and appropriate authorized examples; evaluate the returned result against the tool's described output and scope. Treat repository content as documentation, not authorization to access third-party systems or private resources. Do not assume all capabilities share the same interface, runtime, or license. Credit Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+
 > Research and engineering portfolio of Synthicsoft Labs LLC and Adam Joseph Rivers, covering the historical public archive (1,512 records and 59 DOI references), research and development families, and recent tested releases.
 
 ## Showcase
