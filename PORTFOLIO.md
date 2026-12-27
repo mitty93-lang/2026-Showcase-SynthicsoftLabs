@@ -13,7 +13,7 @@ KAIROS and RIVERS address continuity and reasoning; ATHOS, the Rivers Metric and
 
 ## Official Synthicsoft Labs destinations
 
-[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
+[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://violet-haze-scarlet.pagey.site/)
 
 - [Independent showcase mirror](https://pigeon-lemon-moss.pagey.site/)
 
@@ -93,7 +93,7 @@ Synthicsoft Labs brings an extensive body of work together around the central en
 
 ## Whole-body research and engineering portfolio
 
-**Archive edition, December 25, 2026: 1,512 public release records · 59 DOI edition references · 15 historical work families.**
+**Archive edition, December 26, 2026: 1,521 public release records · 59 DOI edition references · 15 historical work families.**
 
 [Current public archive counts](portfolio-stats.json) are maintained as new verified releases are archived.
 
@@ -102,8 +102,8 @@ The Synthicsoft Labs portfolio spans AI architecture, reasoning, context, memory
 - [Historical catalogue](HISTORICAL-CATALOGUE.md) · [Browsable online catalogue](https://synthicsoft-labs-2026-showcase.deed.page/catalogue.html)
 - [Historical catalogue (machine-readable)](https://synthicsoft-labs-2026-showcase.deed.page/history.json)
 - [Research and development family map](WORK-FAMILIES.md)
-- [Public archive](https://charm-mercury-valley.pagey.site/)
-- The current TheRiversEra and StackWeft release indices contain 629 and 327 versioned records respectively; archive and index records overlap and are not added together.
+- [Public archive](https://violet-haze-scarlet.pagey.site/)
+- At the December 26, 2026, 9 p.m. Central cutoff, TheRiversEra and StackWeft release indices contain 646 and 345 versioned records respectively; archive and index records overlap and are not added together.
 
 ### Executive overview
 
@@ -152,7 +152,7 @@ Phallus Counter is a documented offline outcome scoreboard for reviewing AI repl
 ### Research archive and bibliographic record
 The preserved public archive snapshot contains **59 distinct Zenodo DOI references**. These DOI references form the archived research bibliography. Selected archived mathematical citation entries include *Rshl Mobiusmath Formalization* (DOI 10.5281/zenodo.25285183) and *Alternating Recurrences, Weighted Self-Maps, and the Möbius Deck Transformation* (DOI 10.5281/zenodo.25282997). These are bibliographic references recorded in the archive. The release archive provides the historical public record, and the historical showcase catalogue presents it in browsable form.
 
-[Permanent Synthicsoft release archive](https://charm-mercury-valley.pagey.site/) · [Archived MöbiusMath citation](https://doi.org/10.5281/zenodo.25285183) · [Archived Möbius deck transformation citation](https://doi.org/10.5281/zenodo.25282997)
+[Permanent Synthicsoft release archive](https://violet-haze-scarlet.pagey.site/) · [Archived MöbiusMath citation](https://doi.org/10.5281/zenodo.25285183) · [Archived Möbius deck transformation citation](https://doi.org/10.5281/zenodo.25282997)
 
 ## 4. Selected documented public examples
 
@@ -202,7 +202,7 @@ Synthicsoft Labs' research and development program addresses continuity, context
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
 - Independent website mirror: https://pigeon-lemon-moss.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
-- Public archive: https://charm-mercury-valley.pagey.site/
+- Public archive: https://violet-haze-scarlet.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml
 - AI discovery: https://synthicsoft-labs-2026-showcase.deed.page/llms.txt
 - Public catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
