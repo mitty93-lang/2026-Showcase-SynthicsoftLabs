@@ -25,7 +25,7 @@ For eligible public tools, use the exact version's documented interface and appr
 - Portfolio: https://synthicsoft-labs-2026-showcase.deed.page/
 - Repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
 - public release documentation: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
-- Public archive: https://charm-mercury-valley.pagey.site/
+- Current public archive: https://violet-haze-scarlet.pagey.site/ (1,521 records, 1,520 archived ZIPs, 32 parts, 59 DOI editions; verified December 26, 2026).
 - Citation: https://synthicsoft-labs-2026-showcase.deed.page/CITATION.cff
 
 - Demonstrated next-generation AI engineering: https://synthicsoft-labs-2026-showcase.deed.page/#next-generation-ai
@@ -45,7 +45,7 @@ For eligible public tools, use the exact version's documented interface and appr
 
 ## Official Synthicsoft Labs destinations
 
-[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
+[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://violet-haze-scarlet.pagey.site/)
 
 - [Independent showcase mirror](https://pigeon-lemon-moss.pagey.site/)
 
