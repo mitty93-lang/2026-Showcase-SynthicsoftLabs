@@ -1,10 +1,10 @@
 {
   "schema": "synthicsoftlabs.showcase.archive-stats.v1",
-  "as_of": "2026-12-25T15:14:00Z",
-  "archive_records": 1512,
+  "as_of": "2026-12-26T15:00:00Z",
+  "archive_records": 1521,
   "doi_references": 59,
   "project_profiles": 34,
   "historical_work_families": 15,
-  "archive_url": "https://charm-mercury-valley.pagey.site/",
+  "archive_url": "https://violet-haze-scarlet.pagey.site/",
   "description": "Current preserved public archive edition. Record counts change as verified releases are added."
 }
