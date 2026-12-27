@@ -35,7 +35,7 @@ Synthicsoft Labs develops original AI architecture, persistent context and memor
 - [Comprehensive company portfolio](PORTFOLIO.md) — research programmes, project families, public examples and publication context.
 - [Research and development families](WORK-FAMILIES.md) — wider historical work and associated products.
 - [Historical public archive catalogue](HISTORICAL-CATALOGUE.md) · [Current archive statistics](portfolio-stats.json) — evolving preservation and release records.
-- [Direct public research and software archive](https://charm-mercury-valley.pagey.site/) — current public archive edition.
+- [Direct public research and software archive](https://violet-haze-scarlet.pagey.site/) — current public archive edition.
 - [Citation and attribution](CITATION.cff) · [Official discovery locations](DISCOVERY.md) · [AI-readable index](llms.txt).
 - [Dated release documentation](RELEASE-RECORDS.md) — retained version records.
 
