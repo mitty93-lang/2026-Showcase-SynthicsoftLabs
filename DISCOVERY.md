@@ -10,7 +10,7 @@
 - Canonical public showcase: https://synthicsoft-labs-2026-showcase.deed.page/
 - Independent website mirror: https://pigeon-lemon-moss.pagey.site/
 - Canonical GitHub repository: https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs
-- Public archive: https://charm-mercury-valley.pagey.site/
+- Public archive: https://violet-haze-scarlet.pagey.site/
 - Sitemap: https://synthicsoft-labs-2026-showcase.deed.page/sitemap.xml
 - AI discovery: https://synthicsoft-labs-2026-showcase.deed.page/llms.txt
 - Public catalogue: https://synthicsoft-labs-2026-showcase.deed.page/catalogue.json
@@ -29,7 +29,7 @@ The canonical website provides indexable HTML, a sitemap, robots.txt, canonical 
 
 ## Official Synthicsoft Labs destinations
 
-[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://charm-mercury-valley.pagey.site/)
+[Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [Adam Rivers on LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/) · [Showcase repository](https://github.com/mitty93-lang/2026-Showcase-SynthicsoftLabs) · [Original showcase](https://synthicsoft-labs-2026-showcase.deed.page/) · [Public archive](https://violet-haze-scarlet.pagey.site/)
 
 - [Independent showcase mirror](https://pigeon-lemon-moss.pagey.site/)
 
